@@ -2,6 +2,171 @@
 	{
 		"charts": [],
 		"comment": "",
+		"create_time": "2026-12-24 17:14:00",
+		"id": 5021911725,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/book/26806123 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/26806123/interest/5021911725",
+		"status": "mark",
+		"subject": {
+			"article_intros": [],
+			"author": [
+				"[美]玛莎·C·纳斯鲍姆"
+			],
+			"book_subtitle": "正义的能力理论",
+			"buy_more_uri": "",
+			"card_subtitle": "[美]玛莎·C·纳斯鲍姆 / 2016 / 中国人民大学出版社",
+			"color_scheme": {
+				"_base_color": [
+					0.09061488673139158,
+					0.5852272727272727,
+					0.6901960784313725
+				],
+				"_avg_color": [
+					0.0935672514619883,
+					0.2727272727272727,
+					0.8196078431372549
+				],
+				"primary_color_light": "a57944",
+				"primary_color_dark": "7f5d34",
+				"secondary_color": "f9f7f4",
+				"is_dark": true
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou-img.imnerd.org/book/26806123.jpg",
+			"has_ebook": false,
+			"honor_infos": [],
+			"id": "26806123",
+			"intro": "如果GDP每年都在增长，但却始终有相当比例的民众无法接受基础教育，没有医疗保险，我们能否认为这个国家正在进步？ 纳斯鲍姆教授在本书中批判了以GDP为指挥棒的发展路径，认为当下主流的发展理论忽视了最根本的对尊严和体面的人性需求。\n本书陈述了能力发展模式的结构和政策意义，勾勒出一种有别于罗尔斯正义论的新政治理论，并且讨论了它的哲学渊源和脉络，在承认文化差异的前提下，论证了能力理论路径的普遍价值。纳斯鲍姆同阿玛蒂亚•森教授以及其他同道一起，从最基本的问题出发，通过关切个体人的故事，追踪政策对日常生活的效应，寻求推动民众活出丰满且有活力的人生。",
+			"is_released": true,
+			"is_show": false,
+			"min_sale_price": null,
+			"null_rating_reason": "",
+			"other_versions_count": 3,
+			"pages": [
+				"196"
+			],
+			"pic": {
+				"large": "https://img9.doubanio.com/view/subject/l/public/s29229814.jpg",
+				"normal": "https://img9.doubanio.com/view/subject/m/public/s29229814.jpg"
+			},
+			"press": [
+				"中国人民大学出版社"
+			],
+			"pubdate": [
+				"2016-6-1"
+			],
+			"rating": {
+				"count": 128,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 8.5
+			},
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/26806123",
+			"subtype": "book",
+			"title": "寻求有尊严的生活",
+			"type": "book",
+			"uri": "douban://douban.com/book/26806123",
+			"url": "https://book.douban.com/subject/26806123/",
+			"vendor_icons": [],
+			"vendor_original_price": "",
+			"vendor_sale_price": ""
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
+		"create_time": "2026-12-24 16:22:32",
+		"id": 5021875936,
+		"is_editable": false,
+		"is_private": false,
+		"platforms": [],
+		"rating": null,
+		"sharing_text": "https://www.douban.com/doubanapp/dispatch/book/1012307 来自@豆瓣App",
+		"sharing_url": "https://www.douban.com/doubanapp/dispatch?uri=/subject/1012307/interest/5021875936",
+		"status": "mark",
+		"subject": {
+			"article_intros": [],
+			"author": [
+				"[法] 米歇尔·福柯"
+			],
+			"book_subtitle": "监狱的诞生",
+			"buy_more_uri": "",
+			"card_subtitle": "[法] 米歇尔·福柯 / 2003 / 生活·读书·新知三联书店",
+			"color_scheme": {
+				"_base_color": [
+					0.0641025641025642,
+					0.05416666666666671,
+					0.9411764705882353
+				],
+				"_avg_color": [
+					0.05555555555555569,
+					0.05063291139240512,
+					0.9294117647058824
+				],
+				"primary_color_light": "f2eae5",
+				"primary_color_dark": "f2eae5",
+				"secondary_color": "f9f6f4",
+				"is_dark": false
+			},
+			"controversy_reason": "",
+			"cover_url": "https://dou-img.imnerd.org/book/1012307.jpg",
+			"has_ebook": false,
+			"honor_infos": [
+				{
+					"kind": "book",
+					"rank": 238,
+					"title": "豆瓣图书Top250",
+					"uri": "douban://douban.com/subject_collection/book_top250"
+				}
+			],
+			"id": "1012307",
+			"intro": "本书旨在论述关于现代灵魂与一种新的审判权力之间相互关系的历史，论述现行的科学—法律综合体的系谱。在这种综合体中，惩罚权力获得了自身的基础、证明和规则，扩大了自己的效应，并且用这种综合体掩饰自己超常的独特性。……如果这意味着写一部关于现在的历史，那才是我的兴趣所在。在我这一代对我们的时代进行诊断的哲学家圈子里，福柯是对时代精神影响最持久的。",
+			"is_released": true,
+			"is_show": false,
+			"min_sale_price": null,
+			"null_rating_reason": "",
+			"other_versions_count": 15,
+			"pages": [
+				"377"
+			],
+			"pic": {
+				"large": "https://img3.doubanio.com/view/subject/l/public/s2522397.jpg",
+				"normal": "https://img3.doubanio.com/view/subject/m/public/s2522397.jpg"
+			},
+			"press": [
+				"生活·读书·新知三联书店"
+			],
+			"pubdate": [
+				"2003-1"
+			],
+			"rating": {
+				"count": 13008,
+				"max": 10,
+				"star_count": 4.5,
+				"value": 9.3
+			},
+			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/1012307",
+			"subtype": "book",
+			"title": "规训与惩罚",
+			"type": "book",
+			"uri": "douban://douban.com/book/1012307",
+			"url": "https://book.douban.com/subject/1012307/",
+			"vendor_icons": [],
+			"vendor_original_price": "",
+			"vendor_sale_price": ""
+		},
+		"tags": [],
+		"vote_count": 0
+	},
+	{
+		"charts": [],
+		"comment": "",
 		"create_time": "2026-12-22 15:14:12",
 		"id": 5020268571,
 		"is_editable": false,
@@ -67,7 +232,7 @@
 				"2017-9"
 			],
 			"rating": {
-				"count": 2076,
+				"count": 2074,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -153,7 +318,7 @@
 				"2023-10"
 			],
 			"rating": {
-				"count": 3505,
+				"count": 3508,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -313,7 +478,7 @@
 				"2015-3-1"
 			],
 			"rating": {
-				"count": 3723,
+				"count": 3726,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -402,7 +567,7 @@
 				"2024-5"
 			],
 			"rating": {
-				"count": 4962,
+				"count": 4979,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -441,7 +606,7 @@
 				"[美] Marty Cagan"
 			],
 			"book_subtitle": "打造用户喜爱的产品",
-			"buy_more_uri": "douban://douban.com/book/5914587/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[美] Marty Cagan / 2011 / 华中科技大学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -474,7 +639,7 @@
 			"intro": "为什么市场上那么多软件产品无人问津，成功的产品凤毛麟角？怎样发掘有价值的产品？拿什么说服开发团队接受你的产品设计？如何将敏捷方法融入产品开发？过去二十多年，Marty Cagan作为高级产品经理人为多家一流企业工作过，包括惠普、网景、美国在线、eBay。他亲历了个人电脑 、互联网、 电子商务的起落沉浮。《启示录：打造用户喜爱的产品》从人员、流程、产品三个角度介绍了现代软件（互联网）产品管理的实践经验和理念。七印部落正在翻译作者的博客和授课视频，欢迎访问微博：http://weibo.com/7seals\n-\n“Marty无疑是eBay最出色的产品经理，他对eBay的影响至今仍在。”\n— Frerk-Malte Feller\neBay德国区常务董事\n-\n“Marty是产品管理的行家里手。这本书如醍醐灌顶，让我茅塞顿开。”\n— Judy Gibbons\nAccel Partnets公司风险投资人\n-\n“Marty在工作上自有一套，他总能打造出一流的产品。”\n— Pete Deemer\nYahoo！前任首席产品经理、GoodAgile公司CEO\n-\n“读完这本书，我不得不重新审视产品管理的原则和方法。”\n— Jim Denney\nTiVo产品副总裁\n-\n“产品没有价值，开发团队再优秀也无济于事。要论挑选产品，Marty可谓慧眼独具！”\n— Marty Abbott\neBay前任CTO、AKF Consulting公司合伙人\n-\n“想在软件行业创业，你绕不开这本书！”\n— Chuck Geiger\nPayPal、Travelocity、Ask.com前任CTO",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥13.4",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 3,
 			"pages": [
@@ -491,7 +656,7 @@
 				"2011-5"
 			],
 			"rating": {
-				"count": 9117,
+				"count": 9118,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -816,7 +981,7 @@
 				"2012-3"
 			],
 			"rating": {
-				"count": 447,
+				"count": 448,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -981,7 +1146,7 @@
 				"2026-7"
 			],
 			"rating": {
-				"count": 1150,
+				"count": 1163,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -1060,10 +1225,10 @@
 				"2012-4"
 			],
 			"rating": {
-				"count": 2073,
+				"count": 2074,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/10282582",
 			"subtype": "book",
@@ -1376,7 +1541,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 1387,
+				"count": 1388,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -1534,7 +1699,7 @@
 				"2025-8-1"
 			],
 			"rating": {
-				"count": 12282,
+				"count": 12322,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.2
@@ -1573,7 +1738,7 @@
 				"[美] 罗宾·道斯"
 			],
 			"book_subtitle": "判断与决策心理学",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/25763679/vendors_douban",
 			"card_subtitle": "[美] 雷德·海斯蒂 [美] 罗宾·道斯 / 2013 / 人民邮电出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -1599,7 +1764,7 @@
 			"intro": "大量行为学研究揭示，人类的思维过程存在系统的局限性。人们往往无法做到完全意义上的理性，相反，各种认知缺陷、启发式以及惯性思维决定了我们大多数判断和决策。\n雷德·海斯蒂和罗宾·道斯尽可能用生活化的语言与现实中的事例，向大家介绍判断和决策领域中的基础理论和新研究成果。全书内容可分成六部分：第1-2章介绍了判断和决策领域的学科历史，第3-7章总结了关于判断的心理学研究，第8章论述理性与不确定性间的关系，第9-10章论述偏好与选择问题，第11-12章分别介绍了理性决策理论及描述性决策理论，第13-14章展望了未来的研究方向。附录简单介绍概率论的相关知识。\n作者语言精练、论述严谨，大量采择新的研究成果和研究发现，做出恰如其分的评价和分析。这一点充分显示了作者在“判断决策”这一领域中的积淀，也体现了作者对这一研究领域的总体把握。本书适合心理学和行为科学领域的专家学者参考，也可供那些对“决策判断问题”有兴趣的广大读者阅读。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥50.2",
 			"null_rating_reason": "",
 			"other_versions_count": 5,
 			"pages": [
@@ -1791,7 +1956,7 @@
 				"2021-4-5"
 			],
 			"rating": {
-				"count": 2577,
+				"count": 2580,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -1955,7 +2120,7 @@
 				"2026-1"
 			],
 			"rating": {
-				"count": 79,
+				"count": 80,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -2041,7 +2206,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 16835,
+				"count": 16837,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2123,7 +2288,7 @@
 				"2018-11"
 			],
 			"rating": {
-				"count": 7912,
+				"count": 7927,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -2188,7 +2353,7 @@
 			"intro": "这是一本关于华尔街历史的书，也是一本关于美国金融史和经济史的书。它所描述的历史事件使我们清晰地看到，在很大程度上，华尔街推动了美国从一个原始而单一的经济体成长为一个强大而复杂的经济体。在美国经济发展的每一个阶段中，以华尔街为代表的美国资本市场都扮演着重要的角色。华尔街为美国经济的发展提供源源不断的资金，实现社会资源的优化配置，而华尔街本身也伴随着美国经济的发展而成长为全球金融体系的中心。美国经济的成功是资本市场和实体经济之间协同发展的很好的例证。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥16.46",
+			"min_sale_price": "¥17.0",
 			"null_rating_reason": "",
 			"other_versions_count": 8,
 			"pages": [
@@ -2205,7 +2370,7 @@
 				"2011-1"
 			],
 			"rating": {
-				"count": 4229,
+				"count": 4231,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -2287,7 +2452,7 @@
 				"2019-1"
 			],
 			"rating": {
-				"count": 2475,
+				"count": 2476,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2373,7 +2538,7 @@
 				"1991-6"
 			],
 			"rating": {
-				"count": 40827,
+				"count": 40849,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.6
@@ -2779,7 +2944,7 @@
 				"2013-1-13"
 			],
 			"rating": {
-				"count": 9076,
+				"count": 9077,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.7
@@ -2867,7 +3032,7 @@
 				"2014-1"
 			],
 			"rating": {
-				"count": 16777,
+				"count": 16781,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -3028,7 +3193,7 @@
 				"2011-3"
 			],
 			"rating": {
-				"count": 2028,
+				"count": 2029,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -3109,7 +3274,7 @@
 				"2025-4-15"
 			],
 			"rating": {
-				"count": 1383,
+				"count": 1384,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.2
@@ -3192,7 +3357,7 @@
 				"2024-9-1"
 			],
 			"rating": {
-				"count": 2638,
+				"count": 2650,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -3273,10 +3438,10 @@
 				"2024-12"
 			],
 			"rating": {
-				"count": 683,
+				"count": 685,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.9
+				"value": 8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37128565",
 			"subtype": "book",
@@ -3355,7 +3520,7 @@
 				"2009-1"
 			],
 			"rating": {
-				"count": 3580,
+				"count": 3583,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -3436,7 +3601,7 @@
 				"2016-3"
 			],
 			"rating": {
-				"count": 3072,
+				"count": 3075,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -3596,7 +3761,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 7003,
+				"count": 7005,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -3682,7 +3847,7 @@
 				"2023-6"
 			],
 			"rating": {
-				"count": 18006,
+				"count": 18021,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -3770,7 +3935,7 @@
 				"2025-4"
 			],
 			"rating": {
-				"count": 3371,
+				"count": 3377,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -3932,7 +4097,7 @@
 				"2010-9"
 			],
 			"rating": {
-				"count": 26545,
+				"count": 26558,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -3971,7 +4136,7 @@
 				"[美] 凯文·J.康纳斯"
 			],
 			"book_subtitle": "创伤如何使我们成为另一个人",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/36227281/vendors_douban",
 			"card_subtitle": "[美] 利奈特·S.丹尼恰克 [美] 凯文·J.康纳斯 / 2023 / 人民邮电出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -3997,7 +4162,7 @@
 			"intro": "创伤是超越人的承受能力的痛苦。反复出现的、长期的创伤刺激会形成复杂创伤。解离是人在创伤的刺激下形成的“铠甲”。\n本书从心智模型，大脑的神经生物学变化等方面深刻展现了经历复杂人际创伤的人的困境，介绍了他们在情感、记忆方面的变化，以及他们在人际关系方面出现的困难，厘清了创伤与人格发展之间的复杂关系。作者将他们丰富的临床经验提炼成了一种实用的治疗思路，提出了创伤治疗的三个阶段，并针对治疗师在实践中可能遇到的挑战提供有针对性的解决方法。\n全书细腻、温暖又不失深刻，可读性极强。对于治疗师来说，这是一本实用的治疗指南。本书适合一线的创伤治疗师和曾经历创伤的大众读者。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥34.9",
 			"null_rating_reason": "",
 			"other_versions_count": 1,
 			"pages": [
@@ -4014,7 +4179,7 @@
 				"2023-1"
 			],
 			"rating": {
-				"count": 288,
+				"count": 289,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -4052,7 +4217,7 @@
 				"张天翼"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/35875393/vendors_douban",
 			"card_subtitle": "张天翼 / 2022 / 人民文学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -4085,7 +4250,7 @@
 			"intro": "○ 没有一个女人，是微不足道的\n○ 她们隐秘的悲喜与爱憎，如此迥异，又彼此相通\n○ 李敬泽、梁永安、张莉、笛安 众多名家诚意推荐\n○ 青年实力作家 张天翼 全新女性主题小说集\n------------------------------\n☆ 内容简介\n生活中，“雪”与“山”，都是极其常见却又无法忽视 之物。那如雪般细碎的日常和如山般刻骨的过往，几乎贯穿着每个女性的生命记忆。《如雪如山》正是一个个以女性视角讲述的关于女性生存故事的隐喻。\n作者张天翼以敏感善察的心思和细腻锋利的笔触，通过七位女性主人公的人生断面，梳理出名为“lili”的女性成长史：她可能是春运火车上坐在你对面的恬静女学生立立，也可能是在医院中与你擦肩而过怀抱婴儿、正为产后抑郁症所苦的俪俪，还可能是住你家隔壁已经步入老年的失独母亲丽丽……她们的负累与挣扎，以一种透彻、浓烈的贯穿抵达了生存的真实。\n所有女人身上都暗藏一块相同的拼图，她们隐秘的悲喜与爱憎，如此迥异，又彼此相通。在这本书中，我们或许能找到“该如何生活，如何爱，如何面对在夜晚辗转难眠的自己，如何在未来到来时不至丧失勇气”的答案。\n-------------------------\n☆ 名家推荐\n天翼就是有这个本事，能够让那些灰暗的东西、非常困窘的东西有一种光晕，甚至是迷人的光晕。\n——著名文学评论家 李敬泽\n《如雪如山》以细腻的细节、场景和氛围，写出了现代女性的负累与挣扎。小说的文字透彻而浓重，不屈不挠地抵达了生存的真实，同时从内心传达出的女性共通的精神困境，让读者产生强烈的共感。\n——著名学者 梁永安\n在文学世界里，张天翼像鱼一样，自由，自在，无拘无束。没有什么不可以冲撞，没有什么不可以书写。这真令人惊喜，一个天然没有边界感的作者，不由得不让人抱有期待。\n——著名文学评论家 张莉\n该如何生活，如何爱，如何面对在夜晚辗转难眠的自己，如何在未来到来时不至丧失勇气。这就是张天翼的答案。\n——著名作家 笛安",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥34.8",
 			"null_rating_reason": "",
 			"other_versions_count": 2,
 			"pages": [
@@ -4102,7 +4267,7 @@
 				"2022-4-1"
 			],
 			"rating": {
-				"count": 29154,
+				"count": 29159,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -4184,7 +4349,7 @@
 				"2014-7"
 			],
 			"rating": {
-				"count": 103,
+				"count": 104,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -4264,7 +4429,7 @@
 				"2022-1-8"
 			],
 			"rating": {
-				"count": 3031,
+				"count": 3034,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -4346,7 +4511,7 @@
 				"2018-6"
 			],
 			"rating": {
-				"count": 2110,
+				"count": 2111,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -4665,7 +4830,7 @@
 				"2020-4-1"
 			],
 			"rating": {
-				"count": 2074,
+				"count": 2080,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -4897,7 +5062,7 @@
 			"intro": "《重生》讲述了一个平凡女性在命运绝境中破茧重生的故事。作者王暖暖首次讲述坠崖案故事背后从未公开的细节，用亲身经历证明：即使是最深的裂痕，也能绽放向光而生的勇气。\n我们无法像哪吒那样借助宝莲重生，但凡人肉身，亦能在一次次破碎与重建中，让生命焕发新的光彩。\n这本书不是伤痕的展览，而是一束光——为所有在黑暗中前行的人照亮方向。\n请相信：那些打不垮你的，终将成为你的翅膀。愿这本书化作你掌心的星光，或心底的种子，陪伴你在任何境遇中破土而生。\n生命的可贵，不在于永不坠落，而在于每次跌倒后，都能带着更完整的自己，重新站起来。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥38.64",
+			"min_sale_price": "¥39.4",
 			"null_rating_reason": "",
 			"other_versions_count": 0,
 			"pages": [
@@ -4914,7 +5079,7 @@
 				"2025-8"
 			],
 			"rating": {
-				"count": 4752,
+				"count": 4753,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -5164,7 +5329,7 @@
 				"2024-4-30"
 			],
 			"rating": {
-				"count": 3992,
+				"count": 3993,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.5
@@ -5245,10 +5410,10 @@
 				"2024-3-18"
 			],
 			"rating": {
-				"count": 2523,
+				"count": 2525,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.9
+				"value": 7.8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36462621",
 			"subtype": "book",
@@ -5327,7 +5492,7 @@
 				"2024-4-30"
 			],
 			"rating": {
-				"count": 3872,
+				"count": 3875,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -5409,7 +5574,7 @@
 				"2024-7-1"
 			],
 			"rating": {
-				"count": 369,
+				"count": 370,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -5721,7 +5886,7 @@
 			"intro": "★ 诺奖得主浸透人性毒液的惊世之作，法国文学殿堂级心理剖析范本\n以手术刀般的笔锋剖解了爱情、婚姻、亲情中交织而成的致命心结，写尽人性暗河里的仇恨与救赎。1952年诺贝尔文学奖颁奖词称其“以精神洞察的深度和艺术强度，揭示了人类生活的戏剧”\n★ 誉满全球的文学巨擘，加缪、 三岛由纪夫受其影响\n入选法国伽利玛出版社“七星文库”文学珍本系列及巴黎高师哲学系必读书单；加缪评价“他让罪孽散发出摄人心魄的诗意”（伽利玛出版社《加缪全集》第四卷），三岛由纪夫在其启发下写出《爱的饥渴》\n★ 触达婚姻与家庭背后的“蛇结”，每个困在亲密关系中的现代人都能照见自己\n亲密关系中的种种不幸与痛苦，大多来自盘踞人性深处的“蛇结”：我们只相信自己愿意相信的东西，以此来加固对他人的偏见。当信任坍塌为猜忌，当交谈静默为沉寂，唯有斩断“蛇结”，才能从自我编织的桎梏中解放\n★ 《窄门》译者顾琪静法语直译，更好读、更考究的全新译本\n以冷冽诗性语言还原原著密匝阴郁的文风，消弭翻译障碍，更符合现代中文习惯\n\n★ 资深设计师broussaille私制操刀装帧，精装小开本收藏阅读无负担\n127*184mm便携小开本，内文木浆胶版纸，护封绚烂，内封凛冽，一眼抵达莫里亚克笔下的精神世界\n————————\n律师路易出身低微，吝啬财富而又恶毒冷血，将自己的一生困在猜忌与报复的牢笼中。临老之际，他写下一封控诉妻儿的遗书，在信中他倾泻怨念，控诉妻子过往的情史，斥责她对自己的冷淡，憎恶子女觊觎他的遗产。他精心筹谋，百般算计，计划将财产交给私生子来报复家人。然而，一场意外病危让他的控诉和仇恨化为乌有，遗书遂变为自白和忏悔。死亡到来之际，他直面被怨恨豢养的扭曲灵魂，在爱与信仰中解开缠绕一生的“蛇结”。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥26.1",
+			"min_sale_price": "¥25.5",
 			"null_rating_reason": "",
 			"other_versions_count": 9,
 			"pages": [
@@ -5738,7 +5903,7 @@
 				"2025-4"
 			],
 			"rating": {
-				"count": 17214,
+				"count": 17310,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -5820,7 +5985,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 10866,
+				"count": 10873,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -5899,7 +6064,7 @@
 				"2010-9"
 			],
 			"rating": {
-				"count": 4328,
+				"count": 4329,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -6225,7 +6390,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 42118,
+				"count": 42127,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -6313,7 +6478,7 @@
 				"2015-11-1"
 			],
 			"rating": {
-				"count": 26256,
+				"count": 26262,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -6471,7 +6636,7 @@
 				"2020-9"
 			],
 			"rating": {
-				"count": 6381,
+				"count": 6388,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -6560,7 +6725,7 @@
 				"2020-5"
 			],
 			"rating": {
-				"count": 42702,
+				"count": 42766,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -6642,10 +6807,10 @@
 				"2013-4"
 			],
 			"rating": {
-				"count": 22830,
+				"count": 22834,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.7
+				"value": 7.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/21692813",
 			"subtype": "book",
@@ -6728,7 +6893,7 @@
 				"2018-7"
 			],
 			"rating": {
-				"count": 3199,
+				"count": 3200,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -6764,7 +6929,7 @@
 				"[法] 玛格丽特·杜拉斯"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/1400705/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[法] 玛格丽特·杜拉斯 / 2005 / 上海译文出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -6797,7 +6962,7 @@
 			"intro": "杜拉斯代表作之一，自传性质的小说，获一九八四年法国龚古尔文学奖。全书以法国殖民者在越南的生活为背景，描写贫穷的法国女孩与富有的中国少爷之间深沉而无望的爱情。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥22.3",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 33,
 			"pages": [
@@ -6814,7 +6979,7 @@
 				"2005-7"
 			],
 			"rating": {
-				"count": 157429,
+				"count": 157443,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -6985,10 +7150,10 @@
 				"2023-5-15"
 			],
 			"rating": {
-				"count": 6849,
+				"count": 6862,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36351326",
 			"subtype": "book",
@@ -7225,7 +7390,7 @@
 				"2010-8-1"
 			],
 			"rating": {
-				"count": 1229,
+				"count": 1230,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.5
@@ -7306,7 +7471,7 @@
 				"2022-9"
 			],
 			"rating": {
-				"count": 16366,
+				"count": 16390,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -7389,7 +7554,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 4218,
+				"count": 4220,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -7468,7 +7633,7 @@
 				"2025-9"
 			],
 			"rating": {
-				"count": 747,
+				"count": 750,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7
@@ -7787,7 +7952,7 @@
 				"2013-8"
 			],
 			"rating": {
-				"count": 21260,
+				"count": 21272,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -7868,7 +8033,7 @@
 				"2021-7"
 			],
 			"rating": {
-				"count": 22377,
+				"count": 22397,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -7950,7 +8115,7 @@
 				"2019-5-1"
 			],
 			"rating": {
-				"count": 5432,
+				"count": 5439,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -8033,7 +8198,7 @@
 				"2013-1"
 			],
 			"rating": {
-				"count": 1110,
+				"count": 1112,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.7
@@ -8112,7 +8277,7 @@
 				"2017-6-1"
 			],
 			"rating": {
-				"count": 2795,
+				"count": 2796,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -8431,7 +8596,7 @@
 				"count": 856,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9.3
+				"value": 9.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/35492898",
 			"subtype": "book",
@@ -8510,7 +8675,7 @@
 				"2017-4"
 			],
 			"rating": {
-				"count": 227,
+				"count": 228,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -8993,7 +9158,7 @@
 				"2025-7"
 			],
 			"rating": {
-				"count": 8468,
+				"count": 8508,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -9072,10 +9237,10 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 525,
+				"count": 526,
 				"max": 10,
 				"star_count": 4,
-				"value": 8
+				"value": 8.1
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37235505",
 			"subtype": "book",
@@ -9154,7 +9319,7 @@
 				"2024-6-30"
 			],
 			"rating": {
-				"count": 995,
+				"count": 996,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.7
@@ -9233,7 +9398,7 @@
 				"2023-10"
 			],
 			"rating": {
-				"count": 4177,
+				"count": 4187,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -9272,7 +9437,7 @@
 				"[美]艾莉·布罗什"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/37241704/vendors_douban",
 			"card_subtitle": "[美]艾莉·布罗什 / 2025 / 花城出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -9305,7 +9470,7 @@
 			"intro": "这是一本自传式漫画散文集，讲述作者艾莉从小到大发生的各种搞笑的、难过的和困惑的事。在写这本书时，艾莉的生活遭遇了许多“完蛋时刻”——离婚、被误诊癌症、妹妹去世——生活的暴击让她不断追问人生到底有什么意义，如果没有意义，又该如何面对？这也是这本书里贯穿始终的问题。\n“ 有时候，你只能继续往前走，祈祷自己最终能找到一丁点道理。”\n艾莉就是这样，在经历无数个以为会完蛋的瞬间之后，还是勇敢地往前走着。\n狂野怪诞的画风，孩子气的坦率文字，加上剂量充足的真实，让人大笑，让人感动，让人思考自己的存在。看似简单的寥寥数笔，描画出人性共通的复杂情绪。看着看着，你会惊呼：“我也是啊！”\n* 豆瓣8.4高分漫画《我永远也当不了大人》第二弹！\n* Goodreads 2020年度幽默图书奖提名\n* 一本具备文学性的成人漫画，有17个故事、1600张图，有狗、猫、青蛙和马粪，有好笑的事，也有愤怒、悲伤与孤独。\n* 对生活的解剖式观察，即便是白日梦、吵架和交朋友这样的小事，都能刻画出生活的卑微、荒诞和光亮来。\n* 经历了那么多以为会完蛋的事，我还是活得好好的！",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥39.0",
 			"null_rating_reason": "",
 			"other_versions_count": 2,
 			"pages": [
@@ -9322,7 +9487,7 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 3648,
+				"count": 3664,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -9483,7 +9648,7 @@
 				"2014-5-1"
 			],
 			"rating": {
-				"count": 2474,
+				"count": 2475,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -9563,10 +9728,10 @@
 				"2022-6"
 			],
 			"rating": {
-				"count": 148,
+				"count": 149,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/35923294",
 			"subtype": "book",
@@ -9645,7 +9810,7 @@
 				"2020-1"
 			],
 			"rating": {
-				"count": 2868,
+				"count": 2869,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -9727,10 +9892,10 @@
 				"1999-6"
 			],
 			"rating": {
-				"count": 1053,
+				"count": 1055,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.7
+				"value": 7.8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/1094864",
 			"subtype": "book",
@@ -9964,7 +10129,7 @@
 				"2004-5"
 			],
 			"rating": {
-				"count": 3148,
+				"count": 3149,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.4
@@ -10029,7 +10194,7 @@
 			"intro": "本书是一部深入探讨心理创伤及其治疗的杰作。\n通过丰富的案例和最新的科学研究，本书揭示了身体如何记录创伤，并展示了多种治疗创伤的前沿方法和理论，包括心理治疗、药物治疗以及身体和心灵结合的综合性疗法。\n作者范德考克通过自身经验和其他治疗师的工作，展示了如何帮助患者重拾自我，重新连接大脑，最终实现创伤后的康复。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥57.0",
+			"min_sale_price": "¥63.8",
 			"null_rating_reason": "",
 			"other_versions_count": 6,
 			"pages": [
@@ -10046,7 +10211,7 @@
 				"2016-3"
 			],
 			"rating": {
-				"count": 6309,
+				"count": 6311,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -10214,10 +10379,10 @@
 				"2015-4"
 			],
 			"rating": {
-				"count": 548,
+				"count": 549,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.9
+				"value": 8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/26369365",
 			"subtype": "book",
@@ -10296,7 +10461,7 @@
 				"2023-5"
 			],
 			"rating": {
-				"count": 1692,
+				"count": 1693,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -10378,7 +10543,7 @@
 				"2021-3"
 			],
 			"rating": {
-				"count": 3930,
+				"count": 3931,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.6
@@ -10537,7 +10702,7 @@
 			"null_rating_reason": "",
 			"other_versions_count": 124,
 			"pages": [
-				"1308"
+				"1307"
 			],
 			"pic": {
 				"large": "https://img3.doubanio.com/view/subject/l/public/s33708508.jpg",
@@ -10550,7 +10715,7 @@
 				"2018-10"
 			],
 			"rating": {
-				"count": 23159,
+				"count": 23183,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -10632,7 +10797,7 @@
 				"2017-3"
 			],
 			"rating": {
-				"count": 11172,
+				"count": 11182,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -10715,7 +10880,7 @@
 				"2022-7"
 			],
 			"rating": {
-				"count": 2332,
+				"count": 2333,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -10797,7 +10962,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 22494,
+				"count": 22499,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -10958,7 +11123,7 @@
 				"2012-2-1"
 			],
 			"rating": {
-				"count": 6165,
+				"count": 6167,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -11046,7 +11211,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 7956,
+				"count": 7960,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -11128,7 +11293,7 @@
 				"2013-8-1"
 			],
 			"rating": {
-				"count": 717,
+				"count": 718,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -11207,7 +11372,7 @@
 				"2009-12"
 			],
 			"rating": {
-				"count": 6194,
+				"count": 6196,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -11288,7 +11453,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 4907,
+				"count": 4919,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -11370,7 +11535,7 @@
 				"2025-9-11"
 			],
 			"rating": {
-				"count": 6289,
+				"count": 6309,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -11439,7 +11604,7 @@
 			"intro": "本书是列夫·托尔斯泰的中短篇小说选，包括两个短篇《克罗采奏鸣曲》、《魔鬼》和一个中篇《伊凡·伊里奇之死》。这三个中短篇分别是关于婚姻、爱欲与死亡的主题，围绕着婚姻、家庭、伦理、情欲与死亡，具有有非凡的震慑人心的魅力。\n◐《伊凡·伊里奇之死》被认为是人类文学上描写死亡的巅峰的神作，是托尔斯泰晚年一部重要的代表作。作品一经发表就引起强烈反响，法国作家莫泊桑深深为之折服，曾经感叹说：“我看到，我的全部创作活动都算不上什么，我的整整十卷作品分文不值。”\n◐《克鲁采奏鸣曲》上流贵族情感忏悔录，托翁（据说是本人写照）扮演奥古斯都、卢梭，讲述了一个在漫长的婚姻生活互相怨恨的贵族夫妇，因丈夫认为自己对妻子拥有类似物主的所有权，因此并不尊重妻子，而频频与妻子发生争吵，后来在丈夫对妻子狂烈的性嫉妒中杀死妻子而后反省、忏悔这种肉欲结合的婚姻关系的故事。是托尔斯泰最奇特的作品，当年发表后，俄国审查官只允许发行普通人难以承受的高价版本，美国邮政禁止邮寄刊有《克莱采奏鸣曲》连载的报纸。\n◐《魔鬼》则探寻了人性中的情欲。它认为人是无法控制这种欲望的，无法摆脱，直到欲望对象的毁灭或自己的毁灭。小说对情欲的巨大力量以及其与理性道德的激烈冲突的描写是摄人心魄、无与伦比的。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥55.1",
+			"min_sale_price": "¥53.6",
 			"null_rating_reason": "",
 			"other_versions_count": 27,
 			"pages": [
@@ -11456,7 +11621,7 @@
 				"2017-10"
 			],
 			"rating": {
-				"count": 11331,
+				"count": 11342,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -11625,7 +11790,7 @@
 				"2006-7"
 			],
 			"rating": {
-				"count": 132302,
+				"count": 132314,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -11713,7 +11878,7 @@
 				"2016-5"
 			],
 			"rating": {
-				"count": 27285,
+				"count": 27288,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -11802,7 +11967,7 @@
 				"2015-2"
 			],
 			"rating": {
-				"count": 57941,
+				"count": 57999,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.6
@@ -11973,7 +12138,7 @@
 				"2020-7"
 			],
 			"rating": {
-				"count": 27741,
+				"count": 27751,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -12055,7 +12220,7 @@
 				"2024-1-18"
 			],
 			"rating": {
-				"count": 3562,
+				"count": 3566,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.1
@@ -12224,7 +12389,7 @@
 				"2018-6"
 			],
 			"rating": {
-				"count": 23841,
+				"count": 23858,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -12313,7 +12478,7 @@
 				"2014-6"
 			],
 			"rating": {
-				"count": 44047,
+				"count": 44066,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12399,7 +12564,7 @@
 				"2015-12"
 			],
 			"rating": {
-				"count": 84434,
+				"count": 84455,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -12470,7 +12635,7 @@
 			"intro": "“在成功的经济体中，经济政策一定是务实的，不是意识形态化的。是具体的，不是抽象的。”\n直面真问题、深究真逻辑的复旦大学经济学“毕业课”\n☆ 连接抽象经济学理论与中国发展实际\n在市场机制不完善的情况下，如何实现可行的动员与资源调配，推动经济增长？\n在确保增长的过程中，如 何获得更多资源和时间去建设和完善市场经济？\n☆ 结合学界前沿研究与一线调研经历\n扼要论述+延伸阅读指引，满足弹性认知需求\n生动解说光伏、面板等行业案例，清晰复盘宽窄巷子、华夏幸福等建设经验\n☆ 微观机制+宏观现象 双重维度串联中国经济生活中中知识与现象的碎片\n理解地方政府经济治理的决策与行动逻辑\n解读城市化、房价、贫富差距、债务、国内外贸易生态等现象背后各种要素的联动\n☆ 从热闹的政经新闻中看出门道，从枯燥的政府文件中觉察到机会。\n“了解政府认为应该怎么办，比了解‘我’认为应该怎么办，重要得多。”\n------------------------------------------------------------------------------------------------------\n本书是是兰小欢多年教学、调研与研究内容的凝练，将经济学原理与中国经济发展的实践有机融合，以地方政府投融资为主线，深入浅出地论述了中国经济的发展，笔触简练客观，并广泛采纳了各领域学者的最新研究成果。全书分上下两篇。上篇解释微观机制，包括地方政府的基本事务、收支、土地融资和开发、投资和债务等；下篇解释这些微观行为与宏观现象的联系，包括城市化和工业化、房价、地区差异、债务风险、国内经济结构失衡、国际贸易冲突等。最后一章提炼和总结全书内容。\n\n通过对中国政治经济体系的论述，作者简明地刻画了地方政府进行经济治理的基本方式，并指出，中国政府通过深度介入工业化和城市化的进程，在发展经济的同时逐步推动了市场机制的建立和完善，以一种有别于所谓发达国家经验的方式实现了经济奇迹。基于对改革历程与社会矛盾的回顾与分析，作者也在书中对当前推进的市场化改革与政府转型进行了解读，帮助读者增进对中国发展现实的把握。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥31.9",
+			"min_sale_price": "¥28.8",
 			"null_rating_reason": "",
 			"other_versions_count": 3,
 			"pages": [
@@ -12487,7 +12652,7 @@
 				"2021-8"
 			],
 			"rating": {
-				"count": 111279,
+				"count": 111339,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12526,7 +12691,7 @@
 				"[英] 阿加莎·克里斯蒂"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/1827374/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[英] 阿加莎·克里斯蒂 / 2006 / 人民文学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -12559,9 +12724,9 @@
 			"intro": "午夜过后，一场大雪迫使东方快车停了下来。这辆豪华列车整年都处于满员状态。但那天早上却发现少了一名乘客。一个美国人死在了他的包厢里，他被刺了十二刀，可他包厢的门却是反锁着的。\n随着紧张气氛逐渐增强，侦探赫尔克里·波洛想出了两个侦破此案的方法……",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥30.14",
+			"min_sale_price": "",
 			"null_rating_reason": "",
-			"other_versions_count": 89,
+			"other_versions_count": 92,
 			"pages": [
 				"254"
 			],
@@ -12576,7 +12741,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 157812,
+				"count": 157852,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12664,7 +12829,7 @@
 				"2010-8"
 			],
 			"rating": {
-				"count": 281305,
+				"count": 281373,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12703,7 +12868,7 @@
 				"[美] 哈珀·李"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/6781808/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[美] 哈珀·李 / 2012 / 译林出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -12736,7 +12901,7 @@
 			"intro": "成长总是个让人烦恼的命题。成长有时会很缓慢，如小溪般唱着叮咚的歌曲趟过，有时却如此突如其来，如暴雨般劈头盖脸……三个孩子因为小镇上的几桩冤案经历了猝不及防的成长——痛苦与迷惑，悲伤与愤怒，也有温情与感动。这是爱与真知的成长经典。\n《杀死一只知更鸟》获1961年普利策奖。\n美国图书馆借阅率最高的书，英国青少年最喜爱的小说之一。\n美国中学推荐课外读物。\n由小说改编的电影获第25届奥斯卡三项大奖。\n美国电影协会评选的“100名银幕英雄与恶人”中，派克主演的芬奇律师名列英雄第一位。\n作为史上最受喜爱的小说之一，《杀死一只知更鸟》已获得显赫声誉。它赢得过普利策奖，被翻译成四十多种语言，在世界范围内售出超过三千万册，并曾被拍成，备受欢迎的电影。\n——哈珀•柯林斯出版集团\n斯塔尔六月对北卡罗来纳州律师协会发表演说时，自比为《杀死一只知更鸟》中勇敢的南方白人律师阿蒂克斯•芬奇。斯塔尔凭着他的道德优越感，不把规则、秩序和正直放在眼里，这样一个人居然自比为芬奇，实在令我和比尔难以忍受。\n——希拉里•克林顿\n年轻时看过《梅岗城故事》（即《杀死一只知更鸟》），对片中法律人为弱势者争取权益奋斗，为恶法非法或恶法亦法辩论的故事感到澎湃不已，更加确定要成为法律人的心愿。\n——许宗力（台大法学院院长）",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥32.0",
+			"min_sale_price": "",
 			"null_rating_reason": "",
 			"other_versions_count": 51,
 			"pages": [
@@ -12753,7 +12918,7 @@
 				"2012-9"
 			],
 			"rating": {
-				"count": 165933,
+				"count": 165960,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -12824,7 +12989,7 @@
 			"intro": "只有你身为女人 才会知道这些丑陋的秘密\n两个女人 50年的友谊和战争\n如何成为那个更强大的她，又不被她战胜\n那不勒斯四部曲NO.2\n《我的天才女友》后续， 意大利最神秘的作家费兰特\n探索青年时代的激情、困惑、挣扎、背叛和失去\n全球畅销近千万册 被翻译成40多种语言\n-------------------------\n《新名字的故事》是埃莱娜·费兰特的“那不勒斯四部曲”的第二部，描述了埃莱娜和莉拉的青年时代。在她们的人生以最快的速度急遽分化的那些年里，她们共同体验了爱、失去、困惑、挣扎、嫉妒和隐蔽的破坏。\n莉拉在结婚当天就发现婚姻根本不是她想象的那样，她的初夜几乎是一场强奸。她带着一种强大的破坏欲介入了斯特凡诺的家族生意，似乎成为了她和埃莱娜小时候都想成为的那种女人。久未有身孕的莉拉，和埃莱娜去海边度假休养。而在伊斯基亚岛的那个夏天，改变了所有人的一生……\n出于对莉拉所拥有的爱情的愤怒，“我”（埃莱娜）奋力摆脱这个破败、暴力、充满宿仇的街区。“我”成了街区的第一个大学生，并和一个高级知识分子家庭的男孩订婚，甚至出版了第一本小说。“我”以胜利者的形象回到那不勒斯，却发现告别了丑陋婚姻的莉拉，在一家肉食加工厂备受屈辱地打工。\n当“我”发现自己的小说，其实完全窃取了莉拉交托给“我”的秘密笔记本里那些独特的力量和灵感，“我”被迫面临一个极度痛苦的问题：“我”和莉拉，到底谁离开了，又是谁留下了？\n--------------------------------\n无论是生活还是小说中，一段友谊里，更强大、性格更丰富的那个人会让软弱的那个人的形象变得模糊。但是在埃莱娜和莉拉的关系中，处于弱势的埃莱娜，从自身的从属位置中获得了某种才智——那让莉拉失去了方向，心晕目眩。这种过程很难描述，但也正是这一点让我着迷。可以这么说：在莉拉和埃莱娜的生命中，有很多事件显示了一个人如何从另一人身上汲取力量。但要记住这一点：这不仅表现在她们帮助彼此的层面上，同样也体现为她们互相洗劫，从对方身上窃取情感和知识，消耗对方的力量。\n——埃莱娜•费兰特答意大利《晚邮报》采访（2011）\n那不勒斯四部曲精彩而又持久地探索了嫉妒——这种最为致命的情感，因它有时候会将自己伪装成爱。\n——《纽约书评》\n关于女性友谊和命运的意大利史诗……在荷马和奥维德之后，我们第一次有了一个女性史诗作者。\n——《大西洋月刊》\n费兰特的行文如此清澈，她的叙述如此率真，摄人心魄，引人入胜。——《经济学人》\n对于费兰特而言，小说的首要目的，就是就搅动那些感染的、敞开的伤口，捅开它，让你意识到自己的伤口在哪里，这伤口又从何而来。\n——《洛杉矶书评》\n埃莱娜必须挣脱她从小要面对的那些令人难以忍受的价值，抵抗世俗意义上的成功的诱惑，并从莉拉身上获得知识和力量，却又不能被她压倒……现代小说中对友谊最丰富的描写。\n——NPR\n每个人都应该看有埃莱娜·费兰特署名的任何文字。\n——《波士顿环球报》",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥41.0",
+			"min_sale_price": "¥41.08",
 			"null_rating_reason": "",
 			"other_versions_count": 13,
 			"pages": [
@@ -12841,7 +13006,7 @@
 				"2017-4"
 			],
 			"rating": {
-				"count": 116530,
+				"count": 116564,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -12930,7 +13095,7 @@
 				"2018-7"
 			],
 			"rating": {
-				"count": 104844,
+				"count": 104876,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -13019,10 +13184,10 @@
 				"2018-2"
 			],
 			"rating": {
-				"count": 431957,
+				"count": 432034,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9.2
+				"value": 9.3
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/27614904",
 			"subtype": "book",
@@ -13058,7 +13223,7 @@
 				"[美] 埃里克·霍弗"
 			],
 			"book_subtitle": "群众运动圣经",
-			"buy_more_uri": "douban://douban.com/book/3057556/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[美] 埃里克·霍弗 / 2011 / 广西师范大学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -13091,7 +13256,7 @@
 			"intro": "这本书主要探讨群众运动的一些共有特征，重点是陷入狂热的乌合之众的人格。长期与下层民众打交道的生活经历使作者发现，积极投身群众运动的往往是一些失意者。他们认为自己的生活已无可救药地失败，渴望逃离自我寻求重生，将生命托付给某项神圣伟业让他们感觉不错，整齐划一的集体生活令个人的责任、恐惧、无能得以掩埋。运动的领导者则刻意培养参与者的罪恶感，号召自我牺牲以获救赎。\n自1951年出版后，《狂热分子》即被视为社会科学领域的经典之作，短期内行销50万册以上，被译成10余种语言，是多所大学政治系的必读书。书中俯拾皆是充满智慧的思想火花与一针见血的比喻，风格酷似法国思想家蒙田与帕斯卡尔的随笔。至今，其佳言警句仍不断被引用、辑录。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥54.25",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 8,
 			"pages": [
@@ -13108,7 +13273,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 17746,
+				"count": 17749,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -13197,7 +13362,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 4253,
+				"count": 4268,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -13280,7 +13445,7 @@
 				"2016-12"
 			],
 			"rating": {
-				"count": 3633,
+				"count": 3636,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -13362,7 +13527,7 @@
 				"2014-11"
 			],
 			"rating": {
-				"count": 10313,
+				"count": 10315,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -13444,7 +13609,7 @@
 				"2021-3"
 			],
 			"rating": {
-				"count": 8145,
+				"count": 8150,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -13774,7 +13939,7 @@
 				"count": 475,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.9
+				"value": 7.8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37118116",
 			"subtype": "book",
@@ -14014,10 +14179,10 @@
 				"2019-3"
 			],
 			"rating": {
-				"count": 525,
+				"count": 526,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 8.5
+				"value": 8.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/30257741",
 			"subtype": "book",
@@ -14093,7 +14258,7 @@
 				"2021-1"
 			],
 			"rating": {
-				"count": 1549,
+				"count": 1550,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -14175,7 +14340,7 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 788,
+				"count": 789,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -14339,10 +14504,10 @@
 				"2020-11"
 			],
 			"rating": {
-				"count": 3842,
+				"count": 3845,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 8.7
+				"value": 8.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/35265024",
 			"subtype": "book",
@@ -14750,7 +14915,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 28471,
+				"count": 28476,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -14831,7 +14996,7 @@
 				"2019-1"
 			],
 			"rating": {
-				"count": 30682,
+				"count": 30710,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -14920,7 +15085,7 @@
 				"2017-1"
 			],
 			"rating": {
-				"count": 144652,
+				"count": 144693,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -15009,7 +15174,7 @@
 				"2001-10"
 			],
 			"rating": {
-				"count": 46913,
+				"count": 46935,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -15090,7 +15255,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 11090,
+				"count": 11093,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -15169,7 +15334,7 @@
 				"2023-3-1"
 			],
 			"rating": {
-				"count": 1817,
+				"count": 1820,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -15336,7 +15501,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 11725,
+				"count": 11730,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -15418,7 +15583,7 @@
 				"2019-10"
 			],
 			"rating": {
-				"count": 25396,
+				"count": 25407,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -15587,7 +15752,7 @@
 				"2020-8-31"
 			],
 			"rating": {
-				"count": 1541,
+				"count": 1543,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -15905,7 +16070,7 @@
 				"2019-11"
 			],
 			"rating": {
-				"count": 6384,
+				"count": 6386,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -16144,7 +16309,7 @@
 				"2024-9"
 			],
 			"rating": {
-				"count": 5197,
+				"count": 5203,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -16226,7 +16391,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 7044,
+				"count": 7045,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -16315,7 +16480,7 @@
 				"2016-7"
 			],
 			"rating": {
-				"count": 25096,
+				"count": 25134,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -16404,7 +16569,7 @@
 				"2022-7"
 			],
 			"rating": {
-				"count": 40947,
+				"count": 41016,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -16443,7 +16608,7 @@
 				"马伯庸"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/36104107/vendors_douban",
 			"card_subtitle": "马伯庸 / 2022 / 湖南文艺出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -16476,7 +16641,7 @@
 			"intro": "大唐天宝十四年，长安城的小吏李善德突然接到一个任务：要在贵妃诞日之前，从岭南运来新鲜荔枝。荔枝“一日色变，两日香变，三日味变”，而岭南距长安五千余里，山水迢迢，这是个不可能完成的任务，可为了家人，李善德决心放手一搏：“就算失败，我也想知道，自己倒在距离终点多远的地方。”\n《长安的荔枝》是马伯庸备受好评的历史小说。\n唐朝诗人杜牧的一句“一骑红尘妃子笑，无人知是荔枝来”一千多年来引发了人们的无限遐想，但鲜荔枝的保鲜时限仅有三天，这场跨越五千余里的传奇转运之旅究竟是如何达成的，谁让杨贵妃在长安吃到了来自岭南的鲜荔枝？作者马伯庸就此展开了一场脑洞非常大的想象。\n沿袭马伯庸写作一贯以来的时空紧张感，不仅让读者看到了小人物的乱世生存之道，也感受到了事在人为的热血奋斗。随书附赠“荔枝鲜转运舆图”。\n★ 编辑推荐\n唐朝诗人杜牧的一句“一骑红尘妃子笑，无人知是荔枝来”惹得世人艳羡杨贵妃上千年，但其中的荔枝是如何从五千余里外的岭南运送到长安城的，却鲜有史书详细记载，脑洞大开的马伯庸以此为蓝本构建了一个大唐社畜李善德拼尽全力做项目的故事，虽是历史小说，读者却能从中看到自己的生活影子，大城市买房落脚、职场情商博弈、不得已的违规逾矩等，小人物的挣扎是那么相似。一项将鲜荔枝运逾千里之距的艰难差事，以微观人事折射大唐宏观社会。\n这部口碑非常好的历史小说只花了11天写就，小说刚一连载就获得了广大读者的好评，被数万人点评为神作，推荐值高达96%。微博、抖音、小红书和今日头条，海量读者自发评论和衍生二创。\n本书小开本双封设计，随书附赠“荔枝鲜转运舆图”折页插图一张。\n★ 媒体推荐\n马伯庸把他对历史的熟稔与现实关怀结合在一起，使得文笔能直击人的内心。写的是古人，却经常让我们看到自己。这部《长安的荔枝》就是如此。\n——陕西师范大学历史文化学院教授 于赓哲",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥27.0",
 			"null_rating_reason": "",
 			"other_versions_count": 4,
 			"pages": [
@@ -16493,7 +16658,7 @@
 				"2022-10"
 			],
 			"rating": {
-				"count": 275225,
+				"count": 275289,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -16575,7 +16740,7 @@
 				"2020-10"
 			],
 			"rating": {
-				"count": 2290,
+				"count": 2291,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -16656,7 +16821,7 @@
 				"2023-2"
 			],
 			"rating": {
-				"count": 2498,
+				"count": 2501,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -16737,7 +16902,7 @@
 				"2022-1-1"
 			],
 			"rating": {
-				"count": 2971,
+				"count": 2974,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -16818,7 +16983,7 @@
 				"2024-9"
 			],
 			"rating": {
-				"count": 3624,
+				"count": 3626,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.9
@@ -16901,7 +17066,7 @@
 				"2021-4"
 			],
 			"rating": {
-				"count": 2650,
+				"count": 2652,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -16983,7 +17148,7 @@
 				"2022-1"
 			],
 			"rating": {
-				"count": 5814,
+				"count": 5816,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -17072,7 +17237,7 @@
 				"2025-1"
 			],
 			"rating": {
-				"count": 1145,
+				"count": 1147,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -17244,7 +17409,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 9991,
+				"count": 9998,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -17357,7 +17522,7 @@
 				"卡兰·拉詹（KARAN RAJAN）"
 			],
 			"book_subtitle": "幽默有趣的人体维修指南",
-			"buy_more_uri": "douban://douban.com/book/37130726/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "卡兰·拉詹（KARAN RAJAN） / 2024 / 中信出版集团",
 			"color_scheme": {
 				"_base_color": [
@@ -17383,7 +17548,7 @@
 			"intro": "※《星期日泰晤士报》畅销书、《每日电讯报》《星期日邮报》好评\n你的大脑就像一个古早的电脑操作系统，充斥着糟糕的代码，加载缓慢，更喜欢看猫的表情包，而不是睡觉。如果没有骨骼，你会一团糟，但如果你饱受背痛、颈部疼痛和膝关节崩溃的折磨，你的骨骼就会成为你的囚笼。你的鼻子从设计上讲是一个灾难，容易堵塞、漏水，还会长出随意的毛发。\n这是一本可以拯救你的生命的书，书中介绍的常用健康方法将为你排忧解难，让你更健康。你将了解关于健康的有用或者无用的冷知识：\n※如何用简单的方法提升睡眠质量？\n※拔鼻毛有什么危险？\n※用意念缓解痛苦可行不可行？\n※为什么癌症没有统一且有效的治疗方法？\n你将获得调整睡眠、告别消化不良、让自己的排泄更顺畅的健康建议。这本书能成为指导我们人体整个系统的指导手册，帮助我们照顾自己，并最大限度地利用人体的资源。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥37.95",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 1,
 			"pages": [
@@ -17400,10 +17565,10 @@
 				"2024-12-1"
 			],
 			"rating": {
-				"count": 460,
+				"count": 461,
 				"max": 10,
 				"star_count": 3.5,
-				"value": 7.3
+				"value": 7.4
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37130726",
 			"subtype": "book",
@@ -17489,10 +17654,10 @@
 				"2016-4-15"
 			],
 			"rating": {
-				"count": 527,
+				"count": 528,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 8.8
+				"value": 8.9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/26708760",
 			"subtype": "book",
@@ -17575,7 +17740,7 @@
 				"2015-4"
 			],
 			"rating": {
-				"count": 142905,
+				"count": 142956,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -17657,7 +17822,7 @@
 				"2024-3-1"
 			],
 			"rating": {
-				"count": 3211,
+				"count": 3213,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -17722,7 +17887,7 @@
 			"intro": "年度大片《降临》原著小说来了！与外星人的首次接触，从学习他们的“语言”开始——《降临》（原名《你一生的故事》）选择了这个所有外星题材小说和电影都避而不谈的话题，从研究七肢桶的语言开始，了解他们对世界的认知。不同于人类对于“因”与“果”的线性认知，他们能同时感知所有事件——过去、现在与未来于他们并无区别。那么，学会了他们的语言，是否就能预知未来？假若这个未来是悲观的呢？\n特德·姜是当代优秀的科幻作家之一，出道二十余年，仅发表十五个短篇或中篇，却得遍世界科幻大奖。他的作品超出了太空飞船、机器人大战等人们对于科幻的固有期待，以独特的视角和别样的法则构建世界、讲述故事，充满对人性的反思和对价值观的拷问，科学和文学的魅力都在故事里流光溢彩。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥29.1",
+			"min_sale_price": "¥31.1",
 			"null_rating_reason": "",
 			"other_versions_count": 16,
 			"pages": [
@@ -17739,7 +17904,7 @@
 				"2017-3"
 			],
 			"rating": {
-				"count": 5319,
+				"count": 5321,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -17895,7 +18060,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 1222,
+				"count": 1223,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -18218,7 +18383,7 @@
 				"2021-7-28"
 			],
 			"rating": {
-				"count": 65958,
+				"count": 65992,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -18336,7 +18501,7 @@
 				"王潇"
 			],
 			"book_subtitle": "重建人生秩序",
-			"buy_more_uri": "douban://douban.com/book/35234117/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "王潇 / 2020 / 中信出版集团",
 			"color_scheme": {
 				"_base_color": [
@@ -18362,7 +18527,7 @@
 			"intro": "我们都希望能掌控人生，而人生发生在一段段具体的时间里，我们进行时间管理，是为了创建新的人生秩序。\n每个群体和个体都有着自己的秩序，但时代更迭的速度早已超越了时间管理体系更新的速度，在智能时代，我们需要用新方法论解决新问题。\n这本书从五种时间的分类概念出发，讲述在智能时代的多场景下人如何重新觉知和应用时间，帮助人们获得一种独特的“五种时间”方法论。\n每当你面对选择的时刻，可以来翻开这本书，对照你的分类，回顾书中填写过的表格和答卷，再次重建人生的秩序。\n在时间面前，你永远都有选择。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥33.9",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 0,
 			"pages": [
