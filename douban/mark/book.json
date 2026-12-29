@@ -120,7 +120,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 238,
+					"rank": 244,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -146,7 +146,7 @@
 				"2003-1"
 			],
 			"rating": {
-				"count": 13008,
+				"count": 13015,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -318,7 +318,7 @@
 				"2023-10"
 			],
 			"rating": {
-				"count": 3511,
+				"count": 3517,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -354,7 +354,7 @@
 				"[阿根廷] 胡里奥·科塔萨尔"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/3769738/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[阿根廷] 胡里奥·科塔萨尔 / 2009 / 人民文学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -380,7 +380,7 @@
 			"intro": "《万火归一》是阿根廷文学大师胡利奥·科塔萨尔最具代表性的短篇小说集，由八个短篇组成，每一篇都是传世名篇。\n他优雅细密、玄妙迷人的文字能像上帝的手一样翻云覆雨，复制人类感觉与意识的质地，将你带入一个时空交错，如梦似幻的世界。\n《南方高速》临摹的是因车流被阻滞在高速公路多日而形成的一个临时微型社会里各色人等的心理群像。《会合》里那些幽微而极富诗情的意识流的主人是几度濒临绝境的切•格瓦拉。《万火归一》叠映了古罗马和现代两段同样魂销大火的三角恋情。《另一片天空》下，善感的“我”游荡在家庭、工作与露水情缘之间，神秘少年“南美佬”魅影般出没眼前，依稀竟是十九世纪法国诗人洛特雷阿蒙……",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥145.7",
+			"min_sale_price": "",
 			"null_rating_reason": "",
 			"other_versions_count": 4,
 			"pages": [
@@ -397,7 +397,7 @@
 				"2009-6"
 			],
 			"rating": {
-				"count": 8701,
+				"count": 8705,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -567,10 +567,10 @@
 				"2024-5"
 			],
 			"rating": {
-				"count": 4989,
+				"count": 5007,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9.1
+				"value": 9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36710568",
 			"subtype": "book",
@@ -606,7 +606,7 @@
 				"[美] Marty Cagan"
 			],
 			"book_subtitle": "打造用户喜爱的产品",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/5914587/vendors_douban",
 			"card_subtitle": "[美] Marty Cagan / 2011 / 华中科技大学出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -639,7 +639,7 @@
 			"intro": "为什么市场上那么多软件产品无人问津，成功的产品凤毛麟角？怎样发掘有价值的产品？拿什么说服开发团队接受你的产品设计？如何将敏捷方法融入产品开发？过去二十多年，Marty Cagan作为高级产品经理人为多家一流企业工作过，包括惠普、网景、美国在线、eBay。他亲历了个人电脑 、互联网、 电子商务的起落沉浮。《启示录：打造用户喜爱的产品》从人员、流程、产品三个角度介绍了现代软件（互联网）产品管理的实践经验和理念。七印部落正在翻译作者的博客和授课视频，欢迎访问微博：http://weibo.com/7seals\n-\n“Marty无疑是eBay最出色的产品经理，他对eBay的影响至今仍在。”\n— Frerk-Malte Feller\neBay德国区常务董事\n-\n“Marty是产品管理的行家里手。这本书如醍醐灌顶，让我茅塞顿开。”\n— Judy Gibbons\nAccel Partnets公司风险投资人\n-\n“Marty在工作上自有一套，他总能打造出一流的产品。”\n— Pete Deemer\nYahoo！前任首席产品经理、GoodAgile公司CEO\n-\n“读完这本书，我不得不重新审视产品管理的原则和方法。”\n— Jim Denney\nTiVo产品副总裁\n-\n“产品没有价值，开发团队再优秀也无济于事。要论挑选产品，Marty可谓慧眼独具！”\n— Marty Abbott\neBay前任CTO、AKF Consulting公司合伙人\n-\n“想在软件行业创业，你绕不开这本书！”\n— Chuck Geiger\nPayPal、Travelocity、Ask.com前任CTO",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥13.4",
 			"null_rating_reason": "",
 			"other_versions_count": 3,
 			"pages": [
@@ -656,7 +656,7 @@
 				"2011-5"
 			],
 			"rating": {
-				"count": 9118,
+				"count": 9119,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -1146,10 +1146,10 @@
 				"2026-7"
 			],
 			"rating": {
-				"count": 1175,
+				"count": 1192,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 8.5
+				"value": 8.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37832891",
 			"subtype": "book",
@@ -1225,10 +1225,10 @@
 				"2012-4"
 			],
 			"rating": {
-				"count": 2075,
+				"count": 2076,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.2
+				"value": 8.3
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/10282582",
 			"subtype": "book",
@@ -1304,10 +1304,10 @@
 				"2025-8-1"
 			],
 			"rating": {
-				"count": 1444,
+				"count": 1446,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.1
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37483198",
 			"subtype": "book",
@@ -1620,7 +1620,7 @@
 				"1999-4"
 			],
 			"rating": {
-				"count": 3066,
+				"count": 3068,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -1699,7 +1699,7 @@
 				"2025-8-1"
 			],
 			"rating": {
-				"count": 12356,
+				"count": 12396,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.2
@@ -1738,7 +1738,7 @@
 				"[美] 罗宾·道斯"
 			],
 			"book_subtitle": "判断与决策心理学",
-			"buy_more_uri": "douban://douban.com/book/25763679/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[美] 雷德·海斯蒂 [美] 罗宾·道斯 / 2013 / 人民邮电出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -1764,7 +1764,7 @@
 			"intro": "大量行为学研究揭示，人类的思维过程存在系统的局限性。人们往往无法做到完全意义上的理性，相反，各种认知缺陷、启发式以及惯性思维决定了我们大多数判断和决策。\n雷德·海斯蒂和罗宾·道斯尽可能用生活化的语言与现实中的事例，向大家介绍判断和决策领域中的基础理论和新研究成果。全书内容可分成六部分：第1-2章介绍了判断和决策领域的学科历史，第3-7章总结了关于判断的心理学研究，第8章论述理性与不确定性间的关系，第9-10章论述偏好与选择问题，第11-12章分别介绍了理性决策理论及描述性决策理论，第13-14章展望了未来的研究方向。附录简单介绍概率论的相关知识。\n作者语言精练、论述严谨，大量采择新的研究成果和研究发现，做出恰如其分的评价和分析。这一点充分显示了作者在“判断决策”这一领域中的积淀，也体现了作者对这一研究领域的总体把握。本书适合心理学和行为科学领域的专家学者参考，也可供那些对“决策判断问题”有兴趣的广大读者阅读。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥50.2",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 5,
 			"pages": [
@@ -1939,7 +1939,7 @@
 			"intro": "★2019年美国图书馆协会书单榜中榜非虚构获奖作品\n★2020年安德鲁·卡内基优秀小说与非小说奖入围作品\n★理解拉丁美洲的钥匙，就藏在银、剑、石三股力量交织的历史之中\n.\n【内容简介】\n莱昂诺尔·冈萨雷斯生活的小社区位于秘鲁境内安第斯山脉5 500米的高处，那里是海拔最高的人类居住地之一。与已故的丈夫一样，她在金矿上工作，其工作方式与西班牙征服后的印第安人被迫从事的几无二致。在当地，文盲、营养不良和疾病与五百年前一样盛行，而时至今日，一个矿工的生存状况依然受制于更广阔的全球市场。\n卡洛斯·布埃尔戈斯是古巴人，年轻时曾在安哥拉内战中浴血奋战，现居住于美国新奥尔良郊外的一个安静社区。他是1980年古巴驱逐到美国的数百名罪犯中的一员。他的故事呼应了贯穿拉丁美洲历史的暴力行为，从前哥伦布时代的征战到西班牙殖民的暴行，从19世纪和20世纪的战争与革命到今日的街头动乱和军事镇压。\n哈维尔·阿尔沃是一位来自西班牙巴塞罗那的耶稣会神父，他移民到玻利维亚，数十年如一日在原住民中工作。他自认在思想和情感上都是一名印第安人，因而在自己的“第二祖国”广为人知。尽管他的目标更多是学习而非传教，但他的经历实际上与一段充满变数的过去一脉相承。那时，神父与征服者并肩前进，为了争夺新世界而强制原住民皈依基督教。从那时起，天主教会就在拉丁美洲的政治生活中发挥着中心作用，而这种作用显然具有两面性。\n在《银、剑、石》一书中，秘鲁裔作家玛丽·阿拉纳用丰富的历史资料和扎实的纪实写作将三位当代拉美人的故事与拉丁美洲过去千年的历史无缝编织在一起，从而阐释了自前哥伦布时代至今，定义拉丁美洲的三个恒久主题：来自外部的对资源的无尽索取（银）、挥之不去的暴力阴影（剑），以及根深蒂固的宗教信仰（石）。串联历史与现实，抛开“胜利者视角”，阿拉纳尝试挖掘拉丁美洲的独特经历奠定的“本性”，勾勒出这片土地上人民的身份、心态与命运。\n.\n【编辑推荐】\n1、揭开朦胧面纱，用一本书感知拉丁美洲\n怎样全面把握拉丁美洲的历史和现实？这片土地上的人有着怎样的特征？无论是神秘的古代文明、鲜明的文学风格，还是动荡的政局、不平衡的发展，拉丁美洲究竟为何与世界其他地区如此不同？读完这本书你或许会有答案。\n2、银—剑—石：把握拉美灵魂的三元素\n作者阿拉纳独到而大胆地提出了千年来定义拉丁美洲这片土地的三个恒久主题：银——来自外部的对矿藏资源的无尽索取，剑——根深蒂固的暴力手段，石——宗教信仰的持久力量。它们的影响自殖民者到来之前就已存在，也根植于今日拉美人的思维之中，是理解拉美的重要切入点。\n3、秘鲁裔美国作家真诚思考拉美身份，尝试挖掘拉美的“本性”\n阿拉纳出生于秘鲁利马，9岁移居美国（父亲是秘鲁人，母亲是美国人）。她童年经历了两国生活的转换和适应，对拉美文化身份有多年的思考和洞察，既有丰富的切身经验，又能具备他者视角，既有批判，又有反思，堪称写作本主题的不二人选。\n4、历史与纪实结合的写作手法，兼具全景与洞察\n阿拉纳以记者身份深度跟踪3位访谈对象，短则5年，长则25年，用特稿式的生动写作呈现了他们的经历。她又用扎实而严谨的文献研究铺陈出拉美的千年历史大背景，使我们看见这3位矿工、士兵和神父的生活轨迹如何与数百年前的祖先遥相呼应，拉美人民的命运如何与“银、剑、石”的故事交织在一起。\n.\n【名人/媒体推荐】\n玛丽·阿拉纳的拉美史新著《银、剑、石》意义深远，令人惊叹。建议任何想了解这个半球和我们当前危机的人都去读一读这本书。\n茱莉娅·阿尔瓦雷斯Julia Alvarez\n多米尼加裔美国作家、美国国家荣誉艺术奖章获得者，《蝴蝶飞舞时》作者\n正如阿拉纳本人所言，《银、剑、石》并非一部直截了当的拉丁美洲史。同样，它也不是一部新闻纪实作品。确切而言，它是个混血儿，将学术性的历史分析与深度报道和政治评论结合在一起……有理有据、掷地有声的表达，值得广泛关注。\n阿尔瓦罗·恩里克Álvaro Enrigue\n墨西哥作家、普林斯顿拉美研究项目研究员，《突然死亡》作者\n追寻一个大陆的灵魂是一项非凡壮举，玛丽·阿拉纳以精准的学术性、公允的道德立场和优雅的行文做到了这一点。任何想要了解——真正了解——拉丁美洲是什么以及从何而来的人，不妨从《银、剑、石》开始。\n胡安·加夫列尔·巴斯克斯Juan Gabriel Vásquez\n哥伦比亚作家、《坠物之声》作者\n基于细致入微的研究，这本书的优势在于史诗般的叙事、优美的文笔和丰满的人物刻画……阿拉纳的优势在于她讲故事时的激情与力量，她对过去五百年里是什么塑造了拉丁美洲的阐释触达了真相……上佳之作。\n《华盛顿邮报》\nThe Washington Post\n通过对三重“烙印”的独到挖掘，阿拉纳将拉丁美洲的历史娓娓道来……在这部探索、联结与分析的杰作中，阿拉纳提供了一种扣人心弦、另辟蹊径的视角，重新看待一个被贪婪和暴政背叛的重要地区。\n《书单》（星级书评）\nBooklist (starred review)",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥58.6",
+			"min_sale_price": "¥64.3",
 			"null_rating_reason": "",
 			"other_versions_count": 4,
 			"pages": [
@@ -1956,7 +1956,7 @@
 				"2021-4-5"
 			],
 			"rating": {
-				"count": 2581,
+				"count": 2584,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -2189,7 +2189,7 @@
 			"intro": "《中国哲学简史》打通了古今中外的相关知识，以宏观开阔的视野对中国哲学进行了深入浅出、融会贯通的讲解。在有限的篇幅里融入了冯友兰对中国哲学的理解，是史与思的结晶，充满了人生的睿智与哲人的洞见，寄托着对现实的人文关怀。\n《中国哲学简史》在世界各地有多种译本，拥有众多的读者，是许多大学中国哲学的通用教材，同样，它也是广大读者学习中国古典文化、借鉴中国传统智慧、启迪现实人生的入门书。它是一部名副其实的可以影响大众一生的文化经典。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥22.8",
+			"min_sale_price": "¥25.1",
 			"null_rating_reason": "",
 			"other_versions_count": 33,
 			"pages": [
@@ -2206,7 +2206,7 @@
 				"2013-1-1"
 			],
 			"rating": {
-				"count": 16842,
+				"count": 16854,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.3
@@ -2288,7 +2288,7 @@
 				"2018-11"
 			],
 			"rating": {
-				"count": 7934,
+				"count": 7943,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -2452,7 +2452,7 @@
 				"2019-1"
 			],
 			"rating": {
-				"count": 2477,
+				"count": 2479,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -2512,7 +2512,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 69,
+					"rank": 68,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -2538,7 +2538,7 @@
 				"1991-6"
 			],
 			"rating": {
-				"count": 40880,
+				"count": 40914,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.6
@@ -2780,7 +2780,7 @@
 				"2019-4"
 			],
 			"rating": {
-				"count": 241,
+				"count": 242,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.2
@@ -2944,7 +2944,7 @@
 				"2013-1-13"
 			],
 			"rating": {
-				"count": 9077,
+				"count": 9076,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.7
@@ -3032,7 +3032,7 @@
 				"2014-1"
 			],
 			"rating": {
-				"count": 16782,
+				"count": 16786,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -3193,7 +3193,7 @@
 				"2011-3"
 			],
 			"rating": {
-				"count": 2029,
+				"count": 2028,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -3274,7 +3274,7 @@
 				"2025-4-15"
 			],
 			"rating": {
-				"count": 1384,
+				"count": 1385,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.2
@@ -3357,10 +3357,10 @@
 				"2024-9-1"
 			],
 			"rating": {
-				"count": 2669,
+				"count": 2687,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37021120",
 			"subtype": "book",
@@ -3438,10 +3438,10 @@
 				"2024-12"
 			],
 			"rating": {
-				"count": 689,
+				"count": 690,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.9
+				"value": 8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37128565",
 			"subtype": "book",
@@ -3584,7 +3584,7 @@
 			"intro": "《聪明的投资者》是一本证券投资实务领域的世界级和世纪级的经典著作，自从1949年首次出版以来，在股市上一直被奉为“股票投资圣经”。本修订版在完整保留格雷厄姆原著1973年第4版的基础上，由贾森·兹威格根据近40年尤其是世纪之交全球股市的大动荡现实，对格雷厄姆的原著作了大量的注释和章后点评，进一步检验和佐证了价值投资理论。股神巴菲特为本书撰写的序言和评论是这个版本的又一个亮点。\n本书首先明确了“投资”与“投机”的区别，指出聪明的投资者当如何确定预期收益。本书着重介绍防御型投资者与积极型投资者的投资组合策略，论述了投资者如何应对市场波动。本书还对基金投资、投资者与投资顾问的关系、普通投资者证券分析的一般方法、防御型投资者与积极型投资者的证券选择、可转换证券及认股权证等问题进行了详细阐述。\n本书主要面向个人投资者，全面体现了格雷厄姆的价值投资思想，为普通人在证券投资策略的选择和执行方面提供了重要指导。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥55.4",
+			"min_sale_price": "¥52.8",
 			"null_rating_reason": "",
 			"other_versions_count": 19,
 			"pages": [
@@ -3601,7 +3601,7 @@
 				"2016-3"
 			],
 			"rating": {
-				"count": 3079,
+				"count": 3084,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -3682,7 +3682,7 @@
 				"2019-1-1"
 			],
 			"rating": {
-				"count": 1462,
+				"count": 1463,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -3761,7 +3761,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 7005,
+				"count": 7006,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -3847,7 +3847,7 @@
 				"2023-6"
 			],
 			"rating": {
-				"count": 18036,
+				"count": 18066,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -3935,7 +3935,7 @@
 				"2025-4"
 			],
 			"rating": {
-				"count": 3386,
+				"count": 3390,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -4097,7 +4097,7 @@
 				"2010-9"
 			],
 			"rating": {
-				"count": 26567,
+				"count": 26580,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -4179,7 +4179,7 @@
 				"2023-1"
 			],
 			"rating": {
-				"count": 289,
+				"count": 290,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -4267,7 +4267,7 @@
 				"2022-4-1"
 			],
 			"rating": {
-				"count": 29163,
+				"count": 29165,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -4429,7 +4429,7 @@
 				"2022-1-8"
 			],
 			"rating": {
-				"count": 3036,
+				"count": 3038,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -4669,7 +4669,7 @@
 				"2023-11"
 			],
 			"rating": {
-				"count": 512,
+				"count": 513,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -4751,7 +4751,7 @@
 				"1975-12"
 			],
 			"rating": {
-				"count": 1511,
+				"count": 1512,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.7
@@ -4830,7 +4830,7 @@
 				"2020-4-1"
 			],
 			"rating": {
-				"count": 2087,
+				"count": 2090,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -4888,7 +4888,7 @@
 			},
 			"controversy_reason": "",
 			"cover_url": "https://dou-img.imnerd.org/book/34889217.jpg",
-			"has_ebook": false,
+			"has_ebook": true,
 			"honor_infos": [],
 			"id": "34889217",
 			"intro": "短篇小说集《盲人之歌》首版于1964年，是墨西哥文学大师卡洛斯•富恩特斯的第二部短篇作品集。全书由七篇充满魔幻色彩的奇妙故事构成，分别是《两个埃莱娜》《娃娃女王》《命中注定》《旧道德》《生活的代价》《纯洁的心灵》和《捉海蛇》，其中有四篇都曾被改编成电影搬上大银幕。每篇故事构思精巧，情节设计充满戏剧性，主人公的命运往往在结尾处陡然逆转，令人始料不及。本书标题“盲人之歌”出自西班牙诗人伊塔大司铎胡安•鲁伊斯于十四世纪编纂的一部诗歌汇编集《真爱之书》的最后一部分。本书出版时间与富恩特斯的处女作《戴面具的日子》相隔十年，在这十年中，通过创作《最明净的地区》《良心》《阿尔特米奥•克罗斯之死》《奥拉》这四部长篇作品，富恩特斯积累了丰富的写作经验和娴熟的写作技巧，这一切都使得1964年问世的《盲人之歌》能够成为作家当之无愧的经典力作。",
@@ -4914,7 +4914,7 @@
 				"count": 821,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.5
+				"value": 7.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/34889217",
 			"subtype": "book",
@@ -4922,7 +4922,10 @@
 			"type": "book",
 			"uri": "douban://douban.com/book/34889217",
 			"url": "https://book.douban.com/subject/34889217/",
-			"vendor_icons": [],
+			"vendor_icons": [
+				"https://img3.doubanio.com/f/frodo/161387ce451872cbf51fcb288cd5ffd1dcd89705/pics/vendors/logo_dedao@2x.png",
+				"https://img3.doubanio.com/f/frodo/f6f620132e6d8a02d171f03114bbe2339aa8af97/pics/vendors/logo_doubanread@2x.png"
+			],
 			"vendor_original_price": "",
 			"vendor_sale_price": ""
 		},
@@ -4990,7 +4993,7 @@
 				"2021-9"
 			],
 			"rating": {
-				"count": 238,
+				"count": 240,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -5059,7 +5062,7 @@
 			"intro": "《重生》讲述了一个平凡女性在命运绝境中破茧重生的故事。作者王暖暖首次讲述坠崖案故事背后从未公开的细节，用亲身经历证明：即使是最深的裂痕，也能绽放向光而生的勇气。\n我们无法像哪吒那样借助宝莲重生，但凡人肉身，亦能在一次次破碎与重建中，让生命焕发新的光彩。\n这本书不是伤痕的展览，而是一束光——为所有在黑暗中前行的人照亮方向。\n请相信：那些打不垮你的，终将成为你的翅膀。愿这本书化作你掌心的星光，或心底的种子，陪伴你在任何境遇中破土而生。\n生命的可贵，不在于永不坠落，而在于每次跌倒后，都能带着更完整的自己，重新站起来。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥38.64",
+			"min_sale_price": "¥39.4",
 			"null_rating_reason": "",
 			"other_versions_count": 0,
 			"pages": [
@@ -5076,7 +5079,7 @@
 				"2025-8"
 			],
 			"rating": {
-				"count": 4756,
+				"count": 4758,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -5326,7 +5329,7 @@
 				"2024-4-30"
 			],
 			"rating": {
-				"count": 3997,
+				"count": 4000,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.5
@@ -5407,7 +5410,7 @@
 				"2024-3-18"
 			],
 			"rating": {
-				"count": 2526,
+				"count": 2529,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -5489,7 +5492,7 @@
 				"2024-4-30"
 			],
 			"rating": {
-				"count": 3877,
+				"count": 3881,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -5735,7 +5738,7 @@
 				"count": 388,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.8
+				"value": 7.9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36963102",
 			"subtype": "book",
@@ -5900,7 +5903,7 @@
 				"2025-4"
 			],
 			"rating": {
-				"count": 17383,
+				"count": 17468,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -5982,7 +5985,7 @@
 				"2016-1"
 			],
 			"rating": {
-				"count": 10874,
+				"count": 10883,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -6301,10 +6304,10 @@
 				"2024-11"
 			],
 			"rating": {
-				"count": 866,
+				"count": 869,
 				"max": 10,
 				"star_count": 4,
-				"value": 8
+				"value": 7.9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37013342",
 			"subtype": "book",
@@ -6361,7 +6364,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 236,
+					"rank": 238,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -6387,7 +6390,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 42138,
+				"count": 42148,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -6475,7 +6478,7 @@
 				"2015-11-1"
 			],
 			"rating": {
-				"count": 26271,
+				"count": 26282,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -6537,7 +6540,7 @@
 			"intro": "小说家汤玛斯的人生曾经一帆风顺，如今却陷入低潮。他的作品曾广受好评，现在却再也写不出像样的东西，美丽女友也离他而去，他现在只能与老母亲相依为命。然而这天，当母亲叫不出他的名字，甚至认不出眼前就是她钟爱的艺术家儿子。他的世界瞬间崩解，就在这天，他成了*一个被遗忘的人。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥7.6",
+			"min_sale_price": "¥12.0",
 			"null_rating_reason": "",
 			"other_versions_count": 0,
 			"pages": [
@@ -6616,7 +6619,7 @@
 			"intro": "本书是俄国伟大的批判现实主义作家列夫·托尔斯泰晚年呕心沥血十余载的长篇巨著，也是他一生思想和艺术的结晶。小说通过马斯洛娃以及监狱中的“囚犯”蒙受的不白之冤，对沙皇的法律、法庭、监狱、官吏以及整个国家机构的反人民的本质作了广泛而深刻的揭露，是一面反映俄国农民在革命中矛盾状况的镜子。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥61.7",
+			"min_sale_price": "¥53.9",
 			"null_rating_reason": "",
 			"other_versions_count": 190,
 			"pages": [
@@ -6633,7 +6636,7 @@
 				"2020-9"
 			],
 			"rating": {
-				"count": 6393,
+				"count": 6399,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -6696,7 +6699,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 129,
+					"rank": 128,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -6722,7 +6725,7 @@
 				"2020-5"
 			],
 			"rating": {
-				"count": 42815,
+				"count": 42886,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -6804,7 +6807,7 @@
 				"2013-4"
 			],
 			"rating": {
-				"count": 22837,
+				"count": 22839,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -6890,7 +6893,7 @@
 				"2018-7"
 			],
 			"rating": {
-				"count": 3200,
+				"count": 3202,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -6976,7 +6979,7 @@
 				"2005-7"
 			],
 			"rating": {
-				"count": 157453,
+				"count": 157469,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -7058,7 +7061,7 @@
 				"2020-10"
 			],
 			"rating": {
-				"count": 4113,
+				"count": 4117,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -7147,10 +7150,10 @@
 				"2023-5-15"
 			],
 			"rating": {
-				"count": 6871,
+				"count": 6887,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36351326",
 			"subtype": "book",
@@ -7468,7 +7471,7 @@
 				"2022-9"
 			],
 			"rating": {
-				"count": 16411,
+				"count": 16442,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -7551,7 +7554,7 @@
 				"2021-11"
 			],
 			"rating": {
-				"count": 4222,
+				"count": 4226,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -7630,10 +7633,10 @@
 				"2025-9"
 			],
 			"rating": {
-				"count": 751,
+				"count": 754,
 				"max": 10,
 				"star_count": 3.5,
-				"value": 7.1
+				"value": 7
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37508922",
 			"subtype": "book",
@@ -7712,7 +7715,7 @@
 				"2002-2"
 			],
 			"rating": {
-				"count": 6074,
+				"count": 6075,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -7870,7 +7873,7 @@
 				"2024-3"
 			],
 			"rating": {
-				"count": 375,
+				"count": 376,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -7932,7 +7935,7 @@
 			"intro": "阿尔贝•加缪（1913—1960）是法国声名卓著的小说家、散文家和剧作家，“存在主义”文学的大师。1957年因“热情而冷静地阐明了当代向人类良知提出的种种问题”而获诺贝尔文学奖，是有史以来最年轻的诺奖获奖作家之一。\n加缪在他的小说、戏剧、随笔和论著中深刻地揭示出人在异己的世界中的孤独、个人与自身的日益异化，以及罪恶和死亡的不可避免，但他在揭示出世界的荒诞的同时却并不绝望和颓丧，他主张要在荒诞中奋起反抗，在绝望中坚持真理和正义，他为世人指出了一条基督教和马克思主义以外的自由人道主义道路。他直面惨淡人生的勇气，他“知其不可而为之”的大无畏精神使他在第二次世界大战之后不仅在法国，而且在欧洲并最终在全世界成为他那一代人的代言人和下一代人的精神导师。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥30.66",
+			"min_sale_price": "¥21.0",
 			"null_rating_reason": "",
 			"other_versions_count": 65,
 			"pages": [
@@ -7949,7 +7952,7 @@
 				"2013-8"
 			],
 			"rating": {
-				"count": 21283,
+				"count": 21303,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -8030,7 +8033,7 @@
 				"2021-7"
 			],
 			"rating": {
-				"count": 22423,
+				"count": 22456,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -8112,7 +8115,7 @@
 				"2019-5-1"
 			],
 			"rating": {
-				"count": 5441,
+				"count": 5452,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -8511,10 +8514,10 @@
 				"2023-8-15"
 			],
 			"rating": {
-				"count": 65,
+				"count": 66,
 				"max": 10,
 				"star_count": 3.5,
-				"value": 6.9
+				"value": 6.8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36512686",
 			"subtype": "book",
@@ -9076,7 +9079,7 @@
 				"2021-1"
 			],
 			"rating": {
-				"count": 5042,
+				"count": 5044,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -9155,7 +9158,7 @@
 				"2025-7"
 			],
 			"rating": {
-				"count": 8541,
+				"count": 8575,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -9190,7 +9193,7 @@
 			"author": [
 				"[澳] 格里高利·大卫·罗伯兹 (Gregory David Roberts)"
 			],
-			"book_subtitle": "一个真实的故事",
+			"book_subtitle": "",
 			"buy_more_uri": "",
 			"card_subtitle": "[澳] 格里高利·大卫·罗伯兹 (Gregory David Roberts) / 2025 / 北京联合出版公司",
 			"color_scheme": {
@@ -9234,10 +9237,10 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 526,
+				"count": 527,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.1
+				"value": 8
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37235505",
 			"subtype": "book",
@@ -9316,7 +9319,7 @@
 				"2024-6-30"
 			],
 			"rating": {
-				"count": 996,
+				"count": 997,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 6.7
@@ -9395,7 +9398,7 @@
 				"2023-10"
 			],
 			"rating": {
-				"count": 4192,
+				"count": 4202,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -9484,7 +9487,7 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 3678,
+				"count": 3693,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -9682,7 +9685,7 @@
 				"玛莎·斯威齐（Martha Sweezy）"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "douban://douban.com/book/35923294/vendors_douban",
+			"buy_more_uri": "",
 			"card_subtitle": "[美]理查德·C.施瓦茨（Richard C. Schwartz） 玛莎·斯威齐（Martha Sweezy） / 2022 / 机械工业出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -9708,7 +9711,7 @@
 			"intro": "内在家庭系统（Internal Family Systems,IFS），俗称部分心理学。\n● 理解内在家庭系统（学术）\nIFS在家庭系统治疗的基础上进一步发展，以系统观和整体观的视角看待人的内心世界。它倡导多元心灵范式—认为人的内在包含许多不同的部分（子人格），它们像家庭成员一样相互联系。因此，从学术角度， IFS通常被理解为内在家庭系统。\n● 理解部分心理学（临床/咨访）\nIFS治疗一贯坚持使用来访者觉得舒适和容易的表述。大部分来访者在谈到内在冲突时，都会使用“部分”这个词，它在临床上用起来很有效。IFS创始人理查德·C.施瓦茨将人的内在子人格命名为“部分”，IFS也常被称为部分心理学。\n● IFS去病理化视角\n与“人们具有某种缺陷或疾病”这种治疗观点相反，IFS取向不会给人贴上心理疾病的标签。IFS认定人的内在具有自己所需的所有资源，人们无法发挥内在的力量不是因为资源匮乏，而是受到内在和外在极端关系的限制。因此，IFS致力于帮助人们解除束缚，从而释放内在的力量和资源。\n本书对IFS进行了全面的介绍，包括IFS的缘起、核心概念及应用方法。书中案例展示了与有创伤、焦虑、抑郁、饮食失调、成瘾和其他行为问题的人一起工作的详细步骤，为治疗师提供了实用的策略。此外，本书还详述了IFS在家庭治疗、夫妻治疗和社会系统中的应用前景。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥66.64",
+			"min_sale_price": null,
 			"null_rating_reason": "",
 			"other_versions_count": 5,
 			"pages": [
@@ -9807,7 +9810,7 @@
 				"2020-1"
 			],
 			"rating": {
-				"count": 2870,
+				"count": 2871,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.3
@@ -9889,10 +9892,10 @@
 				"1999-6"
 			],
 			"rating": {
-				"count": 1055,
+				"count": 1058,
 				"max": 10,
 				"star_count": 4,
-				"value": 7.8
+				"value": 7.7
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/1094864",
 			"subtype": "book",
@@ -9968,7 +9971,7 @@
 				"2003-2"
 			],
 			"rating": {
-				"count": 13764,
+				"count": 13765,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -10103,7 +10106,7 @@
 			},
 			"controversy_reason": "",
 			"cover_url": "https://dou-img.imnerd.org/book/1158750.jpg",
-			"has_ebook": false,
+			"has_ebook": true,
 			"honor_infos": [],
 			"id": "1158750",
 			"intro": "身陷重重纠葛的蒋中天驱车离开城区，急驰在一条宽阔的远郊公路上，他将奔赴一个神秘约会。路上不见一辆车，四周不见一个人，天地一片死寂。夕阳渐落，他忽然感到不对。因为前方的公路出现了一个三岔口，暮色灰蒙中，两条公路分别伸向黑暗的远方，遥不可测。他呆住了，对方明明说到达约会之地只有一条路，原来的岔路口呢？他停下车拔对方手机，得到的回答是：不在服务区。\n游移间，只见一驼背老着赶着一群黑羊，慢吞吞地横穿公路。蒋中天急忙上前问询前途，老头埋着向靠左边的岔路指了指，轻摇着羊鞭，默然消失在公路另一端的黑暗中。\n他轻信了这个老头的手指，朝着那条岔路驶去。慌乱中，他忽略了一些致使情节——那些静默的黑羊，自始至终无一只抬起头、露出眼的，还有那老头手上握的羊鞭挂着的是一串黄色纸钱！\n从此，蒋中天走了一条更令他悱恻不安且充满恐怖的不归之路……",
@@ -10137,7 +10140,10 @@
 			"type": "book",
 			"uri": "douban://douban.com/book/1158750",
 			"url": "https://book.douban.com/subject/1158750/",
-			"vendor_icons": [],
+			"vendor_icons": [
+				"https://img3.doubanio.com/f/frodo/161387ce451872cbf51fcb288cd5ffd1dcd89705/pics/vendors/logo_dedao@2x.png",
+				"https://img3.doubanio.com/f/frodo/f6f620132e6d8a02d171f03114bbe2339aa8af97/pics/vendors/logo_doubanread@2x.png"
+			],
 			"vendor_original_price": "",
 			"vendor_sale_price": ""
 		},
@@ -10205,7 +10211,7 @@
 				"2016-3"
 			],
 			"rating": {
-				"count": 6317,
+				"count": 6319,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -10373,7 +10379,7 @@
 				"2015-4"
 			],
 			"rating": {
-				"count": 549,
+				"count": 550,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -10455,7 +10461,7 @@
 				"2023-5"
 			],
 			"rating": {
-				"count": 1695,
+				"count": 1697,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -10537,7 +10543,7 @@
 				"2021-3"
 			],
 			"rating": {
-				"count": 3935,
+				"count": 3937,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.6
@@ -10709,7 +10715,7 @@
 				"2018-10"
 			],
 			"rating": {
-				"count": 23210,
+				"count": 23245,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -10791,7 +10797,7 @@
 				"2017-3"
 			],
 			"rating": {
-				"count": 11188,
+				"count": 11194,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -10874,7 +10880,7 @@
 				"2022-7"
 			],
 			"rating": {
-				"count": 2334,
+				"count": 2335,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -10956,7 +10962,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 22504,
+				"count": 22515,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -11036,10 +11042,10 @@
 				"2024-11"
 			],
 			"rating": {
-				"count": 102,
+				"count": 104,
 				"max": 10,
 				"star_count": 3.5,
-				"value": 7
+				"value": 6.9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37089805",
 			"subtype": "book",
@@ -11074,7 +11080,7 @@
 				"理查德·耶茨"
 			],
 			"book_subtitle": "",
-			"buy_more_uri": "",
+			"buy_more_uri": "douban://douban.com/book/10486418/vendors_douban",
 			"card_subtitle": "理查德·耶茨 / 2012 / 上海译文出版社",
 			"color_scheme": {
 				"_base_color": [
@@ -11100,7 +11106,7 @@
 			"intro": "《十一种孤独》以冷峻的笔触描写了美国二战后五六十年代普通纽约人的生活，写了十一种孤独的人生，主人公都是缺乏安全感、生活不太如意的人：曼哈顿办公楼里被炒的白领、有着杰出想象力的出租车司机、屡屡遭挫、一心想成为作家的年轻人、即将结婚十分迷茫的男女、古怪的老教师、新转学的小学生、肺结核病人、老病号的妻子、爵士钢琴手、郁郁不得志的军官、退役军人等。耶茨笔下都是普通人的普通生活，描写的是普通人的孤独、失落与绝望，他自己曾说：“如果我的作品有什么主题的话，我想只有简单一个：人都是孤独的，没有人逃脱得了，这就是他们的悲剧所在。”",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": null,
+			"min_sale_price": "¥17.2",
 			"null_rating_reason": "",
 			"other_versions_count": 9,
 			"pages": [
@@ -11117,7 +11123,7 @@
 				"2012-2-1"
 			],
 			"rating": {
-				"count": 6170,
+				"count": 6171,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -11205,7 +11211,7 @@
 				"2017-11"
 			],
 			"rating": {
-				"count": 7964,
+				"count": 7976,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -11366,7 +11372,7 @@
 				"2009-12"
 			],
 			"rating": {
-				"count": 6198,
+				"count": 6200,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -11447,7 +11453,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 4923,
+				"count": 4933,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -11529,7 +11535,7 @@
 				"2025-9-11"
 			],
 			"rating": {
-				"count": 6321,
+				"count": 6337,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.6
@@ -11615,7 +11621,7 @@
 				"2017-10"
 			],
 			"rating": {
-				"count": 11353,
+				"count": 11363,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -11784,7 +11790,7 @@
 				"2006-7"
 			],
 			"rating": {
-				"count": 132335,
+				"count": 132357,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -11872,7 +11878,7 @@
 				"2016-5"
 			],
 			"rating": {
-				"count": 27297,
+				"count": 27305,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -11961,7 +11967,7 @@
 				"2015-2"
 			],
 			"rating": {
-				"count": 58069,
+				"count": 58155,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.6
@@ -12132,7 +12138,7 @@
 				"2020-7"
 			],
 			"rating": {
-				"count": 27762,
+				"count": 27768,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -12214,7 +12220,7 @@
 				"2024-1-18"
 			],
 			"rating": {
-				"count": 3566,
+				"count": 3567,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7.1
@@ -12383,7 +12389,7 @@
 				"2018-6"
 			],
 			"rating": {
-				"count": 23875,
+				"count": 23896,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -12445,7 +12451,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 106,
+					"rank": 109,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -12454,7 +12460,7 @@
 			"intro": "《叫魂:1768年中国妖术大恐慌》讲述的是一个关于“盛世妖术”的故事。在中国的千年帝制时代，乾隆皇帝可谓是空前绝后的一人。他建立并巩固起来的大清帝国达到了权力与威望的顶端。然而整个大清的政治与社会生活却被一股名为“叫魂”的妖术搅得天昏地暗。在1768年由春天到秋天的那几个月里，这股妖风竟然冲击了半个中国，百姓为之惶恐，官员为之奔命，连乾隆也为之寝食难安。作者孔飞力细致入微的描写令人颤栗，他生动地再现了各省的恐慌是如何演变成一场全国性的除妖运动。《叫魂:1768年中国妖术大恐慌》也表现出了一种更为宏大的学术视野，在构建以“叫魂”案为中心的“大叙事”的过程中，在方法论的层次上将社会史、文化史、政治史、经济史、区域分析、官僚科层制度分析以及心理分析等研究方法结合在一起。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥24.0",
+			"min_sale_price": "¥29.3",
 			"null_rating_reason": "",
 			"other_versions_count": 9,
 			"pages": [
@@ -12472,7 +12478,7 @@
 				"2014-6"
 			],
 			"rating": {
-				"count": 44094,
+				"count": 44124,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12532,7 +12538,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 85,
+					"rank": 84,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -12558,10 +12564,10 @@
 				"2015-12"
 			],
 			"rating": {
-				"count": 84481,
+				"count": 84521,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9.1
+				"value": 9
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/26672693",
 			"subtype": "book",
@@ -12620,7 +12626,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 49,
+					"rank": 50,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -12629,7 +12635,7 @@
 			"intro": "“在成功的经济体中，经济政策一定是务实的，不是意识形态化的。是具体的，不是抽象的。”\n直面真问题、深究真逻辑的复旦大学经济学“毕业课”\n☆ 连接抽象经济学理论与中国发展实际\n在市场机制不完善的情况下，如何实现可行的动员与资源调配，推动经济增长？\n在确保增长的过程中，如 何获得更多资源和时间去建设和完善市场经济？\n☆ 结合学界前沿研究与一线调研经历\n扼要论述+延伸阅读指引，满足弹性认知需求\n生动解说光伏、面板等行业案例，清晰复盘宽窄巷子、华夏幸福等建设经验\n☆ 微观机制+宏观现象 双重维度串联中国经济生活中中知识与现象的碎片\n理解地方政府经济治理的决策与行动逻辑\n解读城市化、房价、贫富差距、债务、国内外贸易生态等现象背后各种要素的联动\n☆ 从热闹的政经新闻中看出门道，从枯燥的政府文件中觉察到机会。\n“了解政府认为应该怎么办，比了解‘我’认为应该怎么办，重要得多。”\n------------------------------------------------------------------------------------------------------\n本书是是兰小欢多年教学、调研与研究内容的凝练，将经济学原理与中国经济发展的实践有机融合，以地方政府投融资为主线，深入浅出地论述了中国经济的发展，笔触简练客观，并广泛采纳了各领域学者的最新研究成果。全书分上下两篇。上篇解释微观机制，包括地方政府的基本事务、收支、土地融资和开发、投资和债务等；下篇解释这些微观行为与宏观现象的联系，包括城市化和工业化、房价、地区差异、债务风险、国内经济结构失衡、国际贸易冲突等。最后一章提炼和总结全书内容。\n\n通过对中国政治经济体系的论述，作者简明地刻画了地方政府进行经济治理的基本方式，并指出，中国政府通过深度介入工业化和城市化的进程，在发展经济的同时逐步推动了市场机制的建立和完善，以一种有别于所谓发达国家经验的方式实现了经济奇迹。基于对改革历程与社会矛盾的回顾与分析，作者也在书中对当前推进的市场化改革与政府转型进行了解读，帮助读者增进对中国发展现实的把握。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥29.5",
+			"min_sale_price": "¥31.9",
 			"null_rating_reason": "",
 			"other_versions_count": 3,
 			"pages": [
@@ -12646,7 +12652,7 @@
 				"2021-8"
 			],
 			"rating": {
-				"count": 111389,
+				"count": 111460,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12709,7 +12715,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 41,
+					"rank": 40,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -12735,7 +12741,7 @@
 				"2006-5"
 			],
 			"rating": {
-				"count": 157883,
+				"count": 157948,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12823,7 +12829,7 @@
 				"2010-8"
 			],
 			"rating": {
-				"count": 281435,
+				"count": 281520,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -12912,7 +12918,7 @@
 				"2012-9"
 			],
 			"rating": {
-				"count": 165990,
+				"count": 166021,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -13000,7 +13006,7 @@
 				"2017-4"
 			],
 			"rating": {
-				"count": 116595,
+				"count": 116626,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -13089,7 +13095,7 @@
 				"2018-7"
 			],
 			"rating": {
-				"count": 104898,
+				"count": 104943,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -13148,7 +13154,7 @@
 			},
 			"controversy_reason": "",
 			"cover_url": "https://dou-img.imnerd.org/book/27614904.jpg",
-			"has_ebook": false,
+			"has_ebook": true,
 			"honor_infos": [
 				{
 					"kind": "book",
@@ -13178,7 +13184,7 @@
 				"2018-2"
 			],
 			"rating": {
-				"count": 432100,
+				"count": 432183,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -13189,7 +13195,10 @@
 			"type": "book",
 			"uri": "douban://douban.com/book/27614904",
 			"url": "https://book.douban.com/subject/27614904/",
-			"vendor_icons": [],
+			"vendor_icons": [
+				"https://img3.doubanio.com/f/frodo/161387ce451872cbf51fcb288cd5ffd1dcd89705/pics/vendors/logo_dedao@2x.png",
+				"https://img3.doubanio.com/f/frodo/f6f620132e6d8a02d171f03114bbe2339aa8af97/pics/vendors/logo_doubanread@2x.png"
+			],
 			"vendor_original_price": "",
 			"vendor_sale_price": ""
 		},
@@ -13264,7 +13273,7 @@
 				"2011-6"
 			],
 			"rating": {
-				"count": 17752,
+				"count": 17755,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -13353,7 +13362,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 4276,
+				"count": 4289,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -13419,7 +13428,7 @@
 			"intro": "1.国内首次授权出版，市面上仅有的一字未删的原版作品。\n2.资深荣格学者呕心沥血13年考证解读，撰写近20万字导读及全书注解，帮助读者精确理解荣格思想。\n3.领略荣格瑰丽奇绝的想象，驾驭文字在神话世界和梦境中遨游。\n4.欣赏荣格天赋异禀的艺术才华，近距离观摩荣格令人叹为观止的绘画和书法。\n5.援请专业荣格学者精心翻译中文，呈现能够让人读得懂的荣格。\n6.装帧制作精良，全彩四色精装，双封套，四版随机封面，另附赠四张精致明信片，奉献极致阅读体验。\n◆ 内容简介 ◆\n心理学自开创以来，从来没有哪一本书像《红书》这样，从开始写作到出版面世，历经如此漫长的岁月和波折。也很少有著作像《红书》一样，在未曾出版之前，就对20世纪的社会和思想史产生如此深远的影响。《红书》可以被视为荣格的私人日记，记录了他在1914~1930年间的“自我实验”，荣格曾为它花费16年时间精心雕琢，将它视为自己后期著作的核心与关键来源。在此之后，他却又令人费解地突然中断了继续写作，将之束之高阁。直到荣格去世后几十年，荣格继承人协会才授权委托资深荣格学者索努•沙姆达萨尼教授进行编辑、翻译、出版。索努教授为《红书》耗费了13年的心血，才终于使得它面世出版。这本充满神秘色彩的“时光之书”，为充分理解荣格的作品开创了一个新纪元。它打开了一扇独一无二的窗口，让世人可以看到荣格是如何在他生命中的特殊时期修复了他的灵魂，继续研究心理学，从而成为一代大师。不论是它在荣格一生发展中所占据的地位，还是作为一件艺术品，《红书》的出版都堪称一个里程碑。",
 			"is_released": true,
 			"is_show": false,
-			"min_sale_price": "¥94.3",
+			"min_sale_price": "¥98.0",
 			"null_rating_reason": "",
 			"other_versions_count": 15,
 			"pages": [
@@ -13436,7 +13445,7 @@
 				"2016-12"
 			],
 			"rating": {
-				"count": 3638,
+				"count": 3641,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -13518,7 +13527,7 @@
 				"2014-11"
 			],
 			"rating": {
-				"count": 10322,
+				"count": 10325,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -13600,7 +13609,7 @@
 				"2021-3"
 			],
 			"rating": {
-				"count": 8152,
+				"count": 8158,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -13761,7 +13770,7 @@
 				"2017-11-1"
 			],
 			"rating": {
-				"count": 5560,
+				"count": 5561,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.2
@@ -13927,7 +13936,7 @@
 				"2024-12"
 			],
 			"rating": {
-				"count": 475,
+				"count": 476,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.8
@@ -14088,10 +14097,10 @@
 				"2023-8"
 			],
 			"rating": {
-				"count": 594,
+				"count": 595,
 				"max": 10,
-				"star_count": 3.5,
-				"value": 7.4
+				"star_count": 4,
+				"value": 7.5
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36523637",
 			"subtype": "book",
@@ -14331,7 +14340,7 @@
 				"2025-3"
 			],
 			"rating": {
-				"count": 790,
+				"count": 791,
 				"max": 10,
 				"star_count": 4,
 				"value": 8
@@ -14413,7 +14422,7 @@
 				"2024-4"
 			],
 			"rating": {
-				"count": 2000,
+				"count": 2004,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -14495,7 +14504,7 @@
 				"2020-11"
 			],
 			"rating": {
-				"count": 3852,
+				"count": 3853,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.6
@@ -14575,10 +14584,10 @@
 				"2013-8"
 			],
 			"rating": {
-				"count": 391,
+				"count": 392,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 9
+				"value": 9.1
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/24846050",
 			"subtype": "book",
@@ -14906,7 +14915,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 28482,
+				"count": 28491,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -14987,7 +14996,7 @@
 				"2019-1"
 			],
 			"rating": {
-				"count": 30746,
+				"count": 30794,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -15050,7 +15059,7 @@
 			"honor_infos": [
 				{
 					"kind": "book",
-					"rank": 125,
+					"rank": 123,
 					"title": "豆瓣图书Top250",
 					"uri": "douban://douban.com/subject_collection/book_top250"
 				}
@@ -15076,7 +15085,7 @@
 				"2017-1"
 			],
 			"rating": {
-				"count": 144726,
+				"count": 144772,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -15165,7 +15174,7 @@
 				"2001-10"
 			],
 			"rating": {
-				"count": 46960,
+				"count": 46995,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -15246,7 +15255,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 11101,
+				"count": 11114,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -15325,10 +15334,10 @@
 				"2023-3-1"
 			],
 			"rating": {
-				"count": 1821,
+				"count": 1826,
 				"max": 10,
 				"star_count": 4,
-				"value": 8.3
+				"value": 8.2
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/36282004",
 			"subtype": "book",
@@ -15492,7 +15501,7 @@
 				"2015-1"
 			],
 			"rating": {
-				"count": 11739,
+				"count": 11744,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.2
@@ -15574,7 +15583,7 @@
 				"2019-10"
 			],
 			"rating": {
-				"count": 25419,
+				"count": 25432,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -15743,7 +15752,7 @@
 				"2020-8-31"
 			],
 			"rating": {
-				"count": 1543,
+				"count": 1544,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -16300,7 +16309,7 @@
 				"2024-9"
 			],
 			"rating": {
-				"count": 5206,
+				"count": 5215,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.4
@@ -16382,7 +16391,7 @@
 				"2012-1"
 			],
 			"rating": {
-				"count": 7050,
+				"count": 7051,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.8
@@ -16471,7 +16480,7 @@
 				"2016-7"
 			],
 			"rating": {
-				"count": 25169,
+				"count": 25217,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -16560,7 +16569,7 @@
 				"2022-7"
 			],
 			"rating": {
-				"count": 41070,
+				"count": 41145,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -16649,7 +16658,7 @@
 				"2022-10"
 			],
 			"rating": {
-				"count": 275340,
+				"count": 275413,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.5
@@ -16731,10 +16740,10 @@
 				"2020-10"
 			],
 			"rating": {
-				"count": 2292,
+				"count": 2293,
 				"max": 10,
 				"star_count": 4.5,
-				"value": 8.7
+				"value": 8.6
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/35219805",
 			"subtype": "book",
@@ -16812,7 +16821,7 @@
 				"2023-2"
 			],
 			"rating": {
-				"count": 2501,
+				"count": 2504,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.1
@@ -16893,7 +16902,7 @@
 				"2022-1-1"
 			],
 			"rating": {
-				"count": 2976,
+				"count": 2980,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -16974,7 +16983,7 @@
 				"2024-9"
 			],
 			"rating": {
-				"count": 3632,
+				"count": 3636,
 				"max": 10,
 				"star_count": 3.5,
 				"value": 7
@@ -17057,7 +17066,7 @@
 				"2021-4"
 			],
 			"rating": {
-				"count": 2655,
+				"count": 2657,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.9
@@ -17228,10 +17237,10 @@
 				"2025-1"
 			],
 			"rating": {
-				"count": 1150,
+				"count": 1152,
 				"max": 10,
-				"star_count": 4,
-				"value": 8.4
+				"star_count": 4.5,
+				"value": 8.5
 			},
 			"sharing_url": "https://www.douban.com/doubanapp/dispatch/book/37134264",
 			"subtype": "book",
@@ -17400,7 +17409,7 @@
 				"2015-5"
 			],
 			"rating": {
-				"count": 10002,
+				"count": 10018,
 				"max": 10,
 				"star_count": 5,
 				"value": 9.5
@@ -17731,7 +17740,7 @@
 				"2015-4"
 			],
 			"rating": {
-				"count": 143018,
+				"count": 143104,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -17813,7 +17822,7 @@
 				"2024-3-1"
 			],
 			"rating": {
-				"count": 3223,
+				"count": 3232,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 8.7
@@ -18051,7 +18060,7 @@
 				"2024-6"
 			],
 			"rating": {
-				"count": 1225,
+				"count": 1228,
 				"max": 10,
 				"star_count": 4,
 				"value": 8.3
@@ -18209,7 +18218,7 @@
 				"2019-3"
 			],
 			"rating": {
-				"count": 630,
+				"count": 629,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9.1
@@ -18374,7 +18383,7 @@
 				"2021-7-28"
 			],
 			"rating": {
-				"count": 66032,
+				"count": 66067,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
@@ -18456,7 +18465,7 @@
 				"2021-8-10"
 			],
 			"rating": {
-				"count": 284,
+				"count": 285,
 				"max": 10,
 				"star_count": 4,
 				"value": 7.9
@@ -18851,7 +18860,7 @@
 				"2011-1"
 			],
 			"rating": {
-				"count": 6254,
+				"count": 6256,
 				"max": 10,
 				"star_count": 4.5,
 				"value": 9
